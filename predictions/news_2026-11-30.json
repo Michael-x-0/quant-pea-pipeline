@@ -1,0 +1,50 @@
+{
+ "WPEA": {
+  "score": 1,
+  "justif": "Marché mondial fermant novembre en légère hausse (+0,65% S&P 500 lundi), rebond tech fin de mois limitant les dégâts du mois (-3,1% S&P mensuel)."
+ },
+ "PE500": {
+  "score": 1,
+  "justif": "S&P 500 +0,65% lundi 30/11, porté par rebond technologique et annonce Nvidia infrastructure IA en Israël, mois négatif -3,1%."
+ },
+ "PCEU": {
+  "score": 0,
+  "justif": "CAC 40 -0,07% 30/11, DAX -0,27%, FTSE -0,03% ; Europe finit novembre sans catalyseur net, tensions souveraines françaises stables."
+ },
+ "PAEEM": {
+  "score": 1,
+  "justif": "Topix +1,80% 30/11 porté par rebond semi-conducteurs (Kioxia, Advantest), fin novembre positive après correction début mois."
+ },
+ "PTPXE": {
+  "score": 1,
+  "justif": "Nikkei +2,11% 27/11 sur semi-conducteurs, Topix +1,73% ; Morgan Stanley relève Japon à surpondérer visant +22% TOPIX 2027."
+ },
+ "RS2K": {
+  "score": 0,
+  "justif": "Russell 2000 termine novembre sans catalyseur sectoriel majeur ; rebond tech fin mois limité sur petites capitalisations."
+ },
+ "PUST": {
+  "score": 1,
+  "justif": "Nasdaq +1,45% 30/11, +2,61% vendredi 27/11 sur rebond technologique et IA ; mois novembre -3,8% mais clôture positive."
+ },
+ "EXA1": {
+  "score": 0,
+  "justif": "Banques européennes stables fin novembre ; tensions souveraines françaises modérées, pas de choc systémique détectable."
+ },
+ "STEC": {
+  "score": 2,
+  "justif": "Technologie Europe +1,45% (Nasdaq) 30/11 sur rebond semi-conducteurs ; Nvidia plan IA Israël catalyseur, STMicro -3,1% intramonth correction."
+ },
+ "DEFS": {
+  "score": 0,
+  "justif": "Défense Europe pas de catalyseur géopolitique majeur visible 30/11 ; tensions iran-USA modérées, pas d'escalade détectable."
+ },
+ "SMH": {
+  "score": 2,
+  "justif": "Semiconducteurs VanEck +5,101% réalisé vs +0,403 prédit ; rebond 30/11 Nvidia infrastructure IA Israël, Kioxia +12,57%, semi-conducteurs moteur."
+ },
+ "GOAI": {
+  "score": 2,
+  "justif": "IA/Robotique monde +3,798% réalisé ; Nvidia plan infrastructure IA Israël majeur, Anthropic IPO forte ($103), demande IA infrastructure confirmée."
+ }
+}
