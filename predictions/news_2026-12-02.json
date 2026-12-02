@@ -1,0 +1,50 @@
+{
+ "WPEA": {
+  "score": 1,
+  "justif": "Rebond tech et IA porteurs : S&P 500 +0,81%, Nasdaq +1,31%, Nikkei +2,12%, supporté par revalorisations semi-conducteurs et sentiment de risque."
+ },
+ "PE500": {
+  "score": 1,
+  "justif": "S&P 500 +0,81% mardi, rebond prolongé des valeurs IA malgré tensions obligataires (10Y à 5,07%) et anticipations haussière Fed le 9 déc."
+ },
+ "PCEU": {
+  "score": 1,
+  "justif": "CAC 40 +1,04%, DAX +0,51%, Euro Stoxx +0,74% sur la dynamique Wall Street et IA, contrebalancé par hausse taux Bund 10Y de 7bp à 3,32%."
+ },
+ "PAEEM": {
+  "score": 0,
+  "justif": "Pas de catalyseur macro spécifique aux émergents autres que le rebond IA global ; Nikkei et TOPIX supportés par semi-conducteurs mais sans rupture idiosyncratique."
+ },
+ "PTPXE": {
+  "score": 1,
+  "justif": "TOPIX +0,31%, Nikkei +0,46% mercredi, quatrième gain consécutif porté par rallye puces (+4,7% SOX) et yen faible (160,75 $/JPY, 4-mois bas)."
+ },
+ "RS2K": {
+  "score": 0,
+  "justif": "Small caps US : flux retournés vers IA/mega-cap, pas de catalyseur spécifique Russell 2000 ; sentiment global plutôt neutre pour segment."
+ },
+ "PUST": {
+  "score": 1,
+  "justif": "Nasdaq 100 +1,69% mercredi, rebond IA dominant malgré critique congrès Nvidia ; Huang testimony et guidance Marvell tempèrent euphorie."
+ },
+ "EXA1": {
+  "score": 1,
+  "justif": "Banques zone euro : obligataires européens solides malgré hausse Bund 10Y, spread France 7-semaines bas ; taux BCE 17 déc inchangés attendus."
+ },
+ "STEC": {
+  "score": 2,
+  "justif": "Technologie Europe : semiconducteurs rallié 4,7% SOX, optimisme IA soutient STEC mais tensions géopolitiques/taux freinent ; catalyseur notable."
+ },
+ "DEFS": {
+  "score": 1,
+  "justif": "Défense Europe : hausse taux Bund et tensions géopolitiques middling ; pas de rupture catalytique spécifique déploiement/contrats le 2 déc."
+ },
+ "SMH": {
+  "score": 2,
+  "justif": "VanEck Semi-conducteurs : Philadelphia Semiconductor Index +4,7%, rebond chip fort ; mais critiques Nvidia/Huang et guidance Marvell créent volatilité."
+ },
+ "GOAI": {
+  "score": 1,
+  "justif": "IA/Robotique monde : rebond IA généralisé après crashes novembre, Nvidia +2,70% ; mais scrutin congrès atténue enthousiasme, sans choc fondamental."
+ }
+}
