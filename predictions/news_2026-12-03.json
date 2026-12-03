@@ -1,0 +1,50 @@
+{
+ "WPEA": {
+  "score": 0,
+  "justif": "Marchés mondiaux partagés : Europe +0,1%, S&P 500 stable (-0,04%), Japon +1,6%, Nikkei +1,61%, divergences sans catalyseur net identifiable."
+ },
+ "PE500": {
+  "score": -1,
+  "justif": "S&P 500 stable mais rendements Treasury 10 ans à 5,10% (pression obligataire) et tensions sur secteur IA suite audition Nvidia au Congrès."
+ },
+ "PCEU": {
+  "score": 0,
+  "justif": "Stoxx 600 +0,10%, EuroStoxx 50 +0,17% ; technologie +1,74% et défense +2,15% contrebalancent l'inquiétude macro."
+ },
+ "PAEEM": {
+  "score": 1,
+  "justif": "Kospi sud-coréen +3,2%, sixième séance consécutive de gains ; MSCI Asie hors Japon +1% ; dynamique positive malgré préoccupations USA."
+ },
+ "PTPXE": {
+  "score": 1,
+  "justif": "Nikkei +1,61% sixième jour de hausse consécutive ; Topix +1,74% ; yen à 160,97/$ avec risque d'intervention mais soutien technologique régional."
+ },
+ "RS2K": {
+  "score": -1,
+  "justif": "Russell 2000 +0,55% mercredi mais petites caps US moins résilientes que large cap face à rendements Treasury et incertitudes macro."
+ },
+ "PUST": {
+  "score": -1,
+  "justif": "Nasdaq -0,45%, recul des valeurs IA après audition Jensen Huang ; rendements Treasury 10 ans à 5,10% pèsent sur croissance."
+ },
+ "EXA1": {
+  "score": 0,
+  "justif": "Banques zone euro : Commission européenne veut assouplir réglementation prudentielle (positif structurel) mais cyberattaques en hausse détectées par BCE."
+ },
+ "STEC": {
+  "score": 2,
+  "justif": "Secteur techno Europe +1,74% ; stratégie électronique France 2035 annoncée 1 déc 550M€ sur IA/photonique ; STMicro acquiert PICadvanced photonique aujourd'hui."
+ },
+ "DEFS": {
+  "score": 2,
+  "justif": "Défense +2,15% en Europe ; tensions géopolitiques actualisées : Chine teste arme spatiale 2 déc, incident drone iranien détroit Ormuz, Ukraine intensifie frappe."
+ },
+ "SMH": {
+  "score": 2,
+  "justif": "Semiconducteurs bénéficient investissements IA (50% commandes ASMPT 2026 vs 12% en 2024) ; demande forte photonique datacenters IA."
+ },
+ "GOAI": {
+  "score": 2,
+  "justif": "IA/robotique world : France stratégie électronique 2035 avec 550M€, projets européens semiconducteurs IA confirmés 2 déc ; Amazon annonce nouveau modèle IA 2 déc."
+ }
+}
