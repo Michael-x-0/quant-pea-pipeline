@@ -1,50 +1,50 @@
 {
  "WPEA": {
-  "score": 0,
-  "justif": "Marchés mondiaux partagés : Europe +0,1%, S&P 500 stable (-0,04%), Japon +1,6%, Nikkei +1,61%, divergences sans catalyseur net identifiable."
+  "score": -1,
+  "justif": "Indices mondiaux en baisse portés par craintes IA et ventes tech, S&P 500 -1,47 %, Stoxx 600 +0,03 %."
  },
  "PE500": {
-  "score": -1,
-  "justif": "S&P 500 stable mais rendements Treasury 10 ans à 5,10% (pression obligataire) et tensions sur secteur IA suite audition Nvidia au Congrès."
+  "score": -2,
+  "justif": "S&P 500 recule de 1,47 % sur craintes de monétisation IA et miss OpenAI révélé par WSJ."
  },
  "PCEU": {
   "score": 0,
-  "justif": "Stoxx 600 +0,10%, EuroStoxx 50 +0,17% ; technologie +1,74% et défense +2,15% contrebalancent l'inquiétude macro."
+  "justif": "Europe en ordre dispersé, semaine 2 consécutive de gains avec CAC +2,35 % YTD, craintes IA tempérées."
  },
  "PAEEM": {
-  "score": 1,
-  "justif": "Kospi sud-coréen +3,2%, sixième séance consécutive de gains ; MSCI Asie hors Japon +1% ; dynamique positive malgré préoccupations USA."
+  "score": -2,
+  "justif": "Marchés émergents affectés par réévaluation IA globale et anticipation de taux Fed/BoJ en hausse."
  },
  "PTPXE": {
-  "score": 1,
-  "justif": "Nikkei +1,61% sixième jour de hausse consécutive ; Topix +1,74% ; yen à 160,97/$ avec risque d'intervention mais soutien technologique régional."
+  "score": -1,
+  "justif": "Topix -0,23 % mais Nikkei +0,46 %, yen faible freine, BoJ hausse attendue en décembre bien fiée."
  },
  "RS2K": {
-  "score": -1,
-  "justif": "Russell 2000 +0,55% mercredi mais petites caps US moins résilientes que large cap face à rendements Treasury et incertitudes macro."
+  "score": 0,
+  "justif": "Russell 2000 résiliente +1,0 % en 6 mois vs taux montants, petites caps supportées par effet défensive."
  },
  "PUST": {
-  "score": -1,
-  "justif": "Nasdaq -0,45%, recul des valeurs IA après audition Jensen Huang ; rendements Treasury 10 ans à 5,10% pèsent sur croissance."
+  "score": -2,
+  "justif": "Nasdaq 100 -2,37 % impacté par craintes OpenAI GPT-6.2 et choc monétisation IA globale."
  },
  "EXA1": {
-  "score": 0,
-  "justif": "Banques zone euro : Commission européenne veut assouplir réglementation prudentielle (positif structurel) mais cyberattaques en hausse détectées par BCE."
+  "score": -1,
+  "justif": "Banques zone euro en baisse portées par hausse taux imminente BCE 17 déc à 2,75 %."
  },
  "STEC": {
-  "score": 2,
-  "justif": "Secteur techno Europe +1,74% ; stratégie électronique France 2035 annoncée 1 déc 550M€ sur IA/photonique ; STMicro acquiert PICadvanced photonique aujourd'hui."
+  "score": -2,
+  "justif": "Tech Europe chute sur inquiétudes OpenAI revenue miss et révision GPT-6.2, secteur leader du repli."
  },
  "DEFS": {
-  "score": 2,
-  "justif": "Défense +2,15% en Europe ; tensions géopolitiques actualisées : Chine teste arme spatiale 2 déc, incident drone iranien détroit Ormuz, Ukraine intensifie frappe."
+  "score": 1,
+  "justif": "Dépenses défense européennes en hausse (+81% appui politique défense), soutien structurel à moyen terme."
  },
  "SMH": {
-  "score": 2,
-  "justif": "Semiconducteurs bénéficient investissements IA (50% commandes ASMPT 2026 vs 12% en 2024) ; demande forte photonique datacenters IA."
+  "score": -2,
+  "justif": "Semiconducteurs impactés par OpenAI miss et GPT-6.2 décevant, craintes rentabilité cap ex IA."
  },
  "GOAI": {
-  "score": 2,
-  "justif": "IA/robotique world : France stratégie électronique 2035 avec 550M€, projets européens semiconducteurs IA confirmés 2 déc ; Amazon annonce nouveau modèle IA 2 déc."
+  "score": -3,
+  "justif": "IA/robotique fragilisée par miss OpenAI 50Mds vs cible -20%, questions durabilité croissance technologique."
  }
 }
