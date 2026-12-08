@@ -1,0 +1,50 @@
+{
+ "WPEA": {
+  "score": -1,
+  "justif": "Indices mondiaux en repli marqué lundi (-1 à -1,5% US/Tech), pression IA globale sans catalyseur isolable justifiant plus."
+ },
+ "PE500": {
+  "score": -1,
+  "justif": "S&P 500 -1% lundi, correction tech-led et préoccupations CPI/Fed; agenda décisif jeudi limité l'intensité."
+ },
+ "PCEU": {
+  "score": -1,
+  "justif": "Europe Stoxx 50 -0,21%, DAX -0,45% sur contagion IA (Infineon -3,5%); attente BCE 17 décembre maintient prudence."
+ },
+ "PAEEM": {
+  "score": -2,
+  "justif": "MSCI Asie-Pac -0,5% lundi, Nikkei -1,37%, pression IA générale et inquiétude semi-conducteurs affectent EM."
+ },
+ "PTPXE": {
+  "score": -2,
+  "justif": "Japon: PIB Q3 -0,2% t/t (pire qu'attendu, première baisse en 4 trim.), Nikkei -1,37% lundi amplifiait tendance."
+ },
+ "RS2K": {
+  "score": -1,
+  "justif": "Russell 2000 suit la baisse US générale (-0,12% lundi) sans catalyseur small-cap spécifique identifié."
+ },
+ "PUST": {
+  "score": -2,
+  "justif": "Nasdaq -1,49% lundi, tech-heavy avec SK Hynix -5,7%, NVDA -5,7%, Tesla -10,3% ; correction sectorielle notable."
+ },
+ "EXA1": {
+  "score": 0,
+  "justif": "Banques zone euro en attente décision BCE 17 déc (hausse probable 25bp); tension IA équilibrée par resilience macro."
+ },
+ "STEC": {
+  "score": -2,
+  "justif": "Technologie Europe: Infineon -3,5% sur contagion IA mardi; pression sector-wide mais sans rupture majeure."
+ },
+ "DEFS": {
+  "score": 0,
+  "justif": "Défense Europe: pas de catalyseur identifiable lundi; géopolitique stable, normalisation pétrole ne justifie pas signe net."
+ },
+ "SMH": {
+  "score": -3,
+  "justif": "Semi-conducteurs mondiaux: SK Hynix -5,7%, SanDisk -11,35% lundi; TSMC annonce 100 Mds$ US investissement mais IA concerns dominent."
+ },
+ "GOAI": {
+  "score": -2,
+  "justif": "IA/Robotique: préoccupations secteur IA généralisées lundi; TSMC accélère (1nm 2028) mais marché doute croissance court terme."
+ }
+}
