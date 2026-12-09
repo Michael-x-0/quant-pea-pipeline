@@ -1,0 +1,50 @@
+{
+ "WPEA": {
+  "score": -1,
+  "justif": "Marché mondial attentiste avant la Fed (réunion demain 20h), tech rebondit (+0,84% Nasdaq) après deux jours baissiers mais environnement macro fragile, JPY en baisse (-0,38% USD/JPY à 160,43) sur contraction Q3 Japon."
+ },
+ "PE500": {
+  "score": 0,
+  "justif": "S&P 500 +0,48% ce jour, rebond tech technique après -1% hier, Fed attendue haussière +25bp demain 20h: catalyseurs contraires qui s'équilibrent."
+ },
+ "PCEU": {
+  "score": -1,
+  "justif": "CAC 40 -0,43% à 8310, Europe ouvre en hausse (+0,77% attendu CAC) puis recule, secteurs banques +1,23% et tech +1,13% mais toile de fond très attentiste avant décisions Fed et BCE."
+ },
+ "PAEEM": {
+  "score": -2,
+  "justif": "Marché émergent sous pression: contraction Q3 Japon -0,8% annualisé, yen s'affaiblit (USD/JPY +0,38%), Tencent/Alibaba réduisent budgets IA suite restrictions export US, risques géopolitiques Moyen-Orient (attaque tanker qatari)."
+ },
+ "PTPXE": {
+  "score": -3,
+  "justif": "PIB Japon Q3 révisé à -0,8% annualisé (récession, première en 4 trimestres), yen s'affaiblit (USD/JPY 160,78 puis 160,43), consommation faible, pression durable sur actifs Japon."
+ },
+ "RS2K": {
+  "score": -2,
+  "justif": "Russell 2000 -1,7% hier (pire perf parmi indices US majeurs), tech small-caps pressée (semiconducteurs -4% sur 5j vs S&P500 -1,7%), volatilité Fed pesant sur growth specs."
+ },
+ "PUST": {
+  "score": -1,
+  "justif": "Nasdaq-100 +0,84% ce jour (rebond tech), mais perte momentum après chute Tesla -10,4% (fusion SpaceX annulée), Nvidia -5,7% (10-Q retardé), attente Fed demain pressante."
+ },
+ "EXA1": {
+  "score": 0,
+  "justif": "Banques zone euro +1,23% ce jour, mais secteur bancaire reste sensible à trajectoire des taux Fed et BCE; risques de rendements obligataires français en recul (anticipations budgétaires) et incertitudes politiques."
+ },
+ "STEC": {
+  "score": -2,
+  "justif": "Tech Europe +1,13% ce jour mais rebond technique fragile après reculs lourds, semiconcteurs world -4,0% sur 5j (PHLX), risques structurels sur viabilité croissance IA, Nvidia Anthropic en difficulté."
+ },
+ "DEFS": {
+  "score": 1,
+  "justif": "Deutsche Bank analyse favorablement défense européenne: croissance solide perspectives, EIB +5 banques lancent €500M fonds défense 2027, géopolitique Moyen-Orient et Ukraine soutient le secteur sur medium terme."
+ },
+ "SMH": {
+  "score": -3,
+  "justif": "Indices semiconducteurs -4,0% sur 5j (8992 PHLX), Nvidia -5,7% hier, préoccupations viabilité IA, retards productifs (10-Q Nvidia), export controls US resserrent (Tencent/Alibaba pivotent vers fournisseurs chinois), supply chain désynchronisée."
+ },
+ "GOAI": {
+  "score": -2,
+  "justif": "Robotique/IA monde sous pression: Anthropic -7% (CEO halte IA, NSA risks, panne Claude), doutes croissance IA commercial, valoriations repricing, packaging semiconducteurs goulot structurel, inflation R&D."
+ }
+}

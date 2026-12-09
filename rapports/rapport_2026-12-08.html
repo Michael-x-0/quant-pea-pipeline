@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Rapport PEA — 2026-12-08</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Arial, sans-serif; max-width: 1060px; margin: 30px auto; padding: 0 20px; color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.5em; border-bottom: 3px solid #1a4d8f; padding-bottom: 10px; }
+  h2 { font-size: 1.15em; color: #1a4d8f; margin-top: 34px; border-bottom: 1px solid #ddd; padding-bottom: 6px; }
+  h3 { font-size: 1.0em; color: #333; margin-top: 22px; }
+  table { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: 0.92em; }
+  th, td { border: 1px solid #ddd; padding: 6px 9px; text-align: right; }
+  th { background: #1a4d8f; color: #fff; text-align: center; }
+  td:first-child, th:first-child { text-align: left; font-weight: 600; }
+  tr:nth-child(even) { background: #f6f8fb; }
+  .pos { color: #0a7a2f; font-weight: 600; }
+  .neg { color: #b3221e; font-weight: 600; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 0.85em; font-weight: 600; }
+  .ok { background: #dff3e3; color: #0a7a2f; }
+  .nok { background: #fbe0df; color: #b3221e; }
+  .note { background: #fff8e1; border-left: 4px solid #f0ad4e; padding: 10px 14px; margin: 14px 0; font-size: 0.93em; }
+  .reserve { background: #fdeceb; border-left: 4px solid #b3221e; padding: 10px 14px; margin: 14px 0; font-size: 0.93em; }
+  .calib { background: #eef4fb; border-left: 4px solid #1a4d8f; padding: 10px 14px; margin: 14px 0; font-size: 0.93em; }
+  .sect th { background: #6b4d8f; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #ddd; font-size: 0.85em; color: #555; }
+  .small { font-size: 0.85em; color: #555; }
+  td.just { text-align: left; font-weight: 400; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<h1>📊 Rapport PEA — 2026-12-08</h1>
+<p class="small">Analyste quotidien automatisé — modèle <strong>v2.0</strong>. Univers : 7 ETF socle (éligibles PEA, hors scope PAD) + 5 ETF sectoriels <strong>en suivi seul</strong>. Données Boursorama EOD, clôture Euronext définitive.</p>
+<div class="reserve"><strong>Statut PAD des lignes sectorielles.</strong> Les cinq ETF sectoriels (EXA1, STEC, DEFS, SMH, HLT) sont des fonds sectoriels au sens des critères PAD : ils sont <strong>en scope</strong> et ne sont pas investissables par Michael sans autorisation préalable. Ils figurent ici à titre de suivi de marché uniquement — aucun avis d'investissement personnel n'est formulé sur ces lignes.</div>
+<h2>1. Cours et variations exactes (source : dataset local)</h2>
+<h3>Socle — investissable</h3>
+<table>
+<tr><th>Ticker</th><th>Close</th><th>Var 1J</th><th>Var 5J</th><th>YTD</th><th>Var 1 an</th><th>RSI14</th><th>Z20</th><th>Vol. 20j ann.</th></tr>
+<tr><td>WPEA</td><td>6,989</td><td class="neg">-0,19%</td><td class="neg">-1,85%</td><td class="pos">+14,19%</td><td class="pos">+13,03%</td><td>47,4</td><td>-0,01</td><td>24,8%</td></tr>
+<tr><td>PE500</td><td>53,080</td><td class="neg">-0,23%</td><td class="neg">-3,21%</td><td class="pos">+9,56%</td><td class="pos">+8,80%</td><td>42,2</td><td>-0,62</td><td>29,8%</td></tr>
+<tr><td>PCEU</td><td>40,540</td><td class="neg">-0,20%</td><td class="pos">+0,66%</td><td class="pos">+13,30%</td><td class="pos">+11,48%</td><td>56,0</td><td>0,74</td><td>16,6%</td></tr>
+<tr><td>PAEEM</td><td>33,195</td><td class="neg">-0,06%</td><td class="neg">-4,20%</td><td class="pos">+15,78%</td><td class="pos">+11,33%</td><td>47,2</td><td>0,05</td><td>46,7%</td></tr>
+<tr><td>PTPXE</td><td>38,775</td><td class="neg">-0,59%</td><td class="neg">-2,06%</td><td class="pos">+21,13%</td><td class="pos">+17,75%</td><td>49,5</td><td>0,29</td><td>24,6%</td></tr>
+<tr><td>RS2K</td><td>374,620</td><td class="neg">-1,12%</td><td class="neg">-2,58%</td><td class="pos">+17,74%</td><td class="pos">+15,60%</td><td>47,1</td><td>-0,06</td><td>22,5%</td></tr>
+<tr><td>PUST</td><td>97,760</td><td class="pos">+0,21%</td><td class="neg">-3,53%</td><td class="pos">+12,65%</td><td class="pos">+11,96%</td><td>45,8</td><td>-0,23</td><td>42,5%</td></tr>
+</table>
+<h3>Sectoriels — suivi seul</h3>
+<table class="sect">
+<tr><th>Ticker</th><th>Close</th><th>Var 1J</th><th>Var 5J</th><th>YTD</th><th>Var 1 an</th><th>RSI14</th><th>Z20</th><th>Vol. 20j ann.</th></tr>
+<tr><td>EXA1</td><td>18,934</td><td class="neg">-0,19%</td><td class="neg">-1,48%</td><td class="pos">+11,05%</td><td class="pos">+8,69%</td><td>46,1</td><td>-0,37</td><td>27,0%</td></tr>
+<tr><td>STEC</td><td>7,243</td><td class="pos">+0,32%</td><td class="pos">+1,81%</td><td class="pos">+13,74%</td><td class="pos">+7,46%</td><td>46,8</td><td>0,20</td><td>35,7%</td></tr>
+<tr><td>DEFS</td><td>5,932</td><td class="pos">+0,19%</td><td class="pos">+4,31%</td><td class="pos">+5,48%</td><td class="neg">-2,80%</td><td>62,8</td><td>1,49</td><td>25,0%</td></tr>
+<tr><td>SMH</td><td>72,673</td><td class="neg">-0,53%</td><td class="neg">-8,65%</td><td class="pos">+37,17%</td><td class="pos">+28,31%</td><td>42,4</td><td>-0,81</td><td>87,2%</td></tr>
+<tr><td>GOAI</td><td>137,510</td><td class="pos">+1,39%</td><td class="neg">-0,15%</td><td class="pos">+22,00%</td><td class="pos">+21,25%</td><td>51,5</td><td>0,78</td><td>49,9%</td></tr>
+</table>
+<h2>2. Bilan des prédictions passées (auto-évaluation)</h2>
+<p class="small">Comparaison des prédictions J+1 faites le 2026-12-07 vs réalisé exact du dataset. Univers évalué : 12 tickers (socle + sectoriel).</p>
+<table>
+<tr><th>Ticker</th><th>Prédit %</th><th>Réalisé %</th><th>Erreur (pts)</th><th>Direction</th></tr>
+<tr><td>WPEA</td><td>-0,12</td><td>-0,19</td><td>-0,07</td><td><span class="badge ok">OUI</span></td></tr>
+<tr><td>PE500</td><td>+0,00</td><td>-0,23</td><td>-0,23</td><td><span class="badge nok">NON</span></td></tr>
+<tr><td>PCEU</td><td>-0,18</td><td>-0,20</td><td>-0,01</td><td><span class="badge ok">OUI</span></td></tr>
+<tr><td>PAEEM</td><td>-0,24</td><td>-0,06</td><td>+0,18</td><td><span class="badge ok">OUI</span></td></tr>
+<tr><td>PTPXE</td><td>-0,23</td><td>-0,59</td><td>-0,36</td><td><span class="badge ok">OUI</span></td></tr>
+<tr><td>RS2K</td><td>-0,16</td><td>-1,12</td><td>-0,96</td><td><span class="badge ok">OUI</span></td></tr>
+<tr><td>PUST</td><td>-0,12</td><td>+0,21</td><td>+0,32</td><td><span class="badge nok">NON</span></td></tr>
+<tr><td>EXA1</td><td>-0,12</td><td>-0,19</td><td>-0,07</td><td><span class="badge ok">OUI</span></td></tr>
+<tr><td>STEC</td><td>-0,30</td><td>+0,32</td><td>+0,62</td><td><span class="badge nok">NON</span></td></tr>
+<tr><td>DEFS</td><td>-0,28</td><td>+0,19</td><td>+0,47</td><td><span class="badge nok">NON</span></td></tr>
+<tr><td>SMH</td><td>+0,04</td><td>-0,53</td><td>-0,57</td><td><span class="badge nok">NON</span></td></tr>
+<tr><td>GOAI</td><td>-0,42</td><td>+1,39</td><td>+1,81</td><td><span class="badge nok">NON</span></td></tr>
+</table>
+<p><strong>6/12 directions correctes</strong> &middot; erreur moyenne signée <strong>+0,09 pt</strong> &middot; erreur absolue moyenne <strong>0,47 pt</strong>.</p><h2>3. Prédictions — J+1 / J+5 / fin d'année</h2>
+<p class="small">Valeur unique = signal quant déterministe + overlay news borné. Échelle news <strong>[-5, +5]</strong> (élargie le 11/08/2026) · J+1 : quant + score×0,04 · J+5 : quant + score×0,10 · EOY : quant + score×0,30. Influence maximale des news : ±0,20 pt (J+1), ±0,50 pt (J+5), ±1,50 pt (EOY) — identique à la v1 malgré l'échelle élargie. Barème : config/news_scale.md</p>
+<h3>Socle</h3>
+<table>
+<tr><th>Ticker</th><th>Quant J+1</th><th>News</th><th>Préd. J+1</th><th>Quant J+5</th><th>Préd. J+5</th><th>Quant EOY</th><th>Préd. EOY</th><th>Justification du score news</th></tr>
+<tr><td>WPEA</td><td class="neg">-0,05%</td><td>-1</td><td class="neg">-0,09%</td><td class="neg">-0,30%</td><td class="neg">-0,40%</td><td class="neg">-0,44%</td><td class="neg">-0,74%</td><td class="just">Marché mondial attentiste avant la Fed (réunion demain 20h), tech rebondit (+0,84% Nasdaq) après deux jours baissiers mais environnement macro fragile, JPY en baisse (-0,38% USD/JPY à 160,43) sur contraction Q3 Japon.</td></tr>
+<tr><td>PE500</td><td class="pos">+0,08%</td><td>+0</td><td class="pos">+0,08%</td><td class="neg">-0,18%</td><td class="neg">-0,18%</td><td class="neg">-0,70%</td><td class="neg">-0,70%</td><td class="just">S&P 500 +0,48% ce jour, rebond tech technique après -1% hier, Fed attendue haussière +25bp demain 20h: catalyseurs contraires qui s'équilibrent.</td></tr>
+<tr><td>PCEU</td><td class="neg">-0,14%</td><td>-1</td><td class="neg">-0,18%</td><td class="neg">-0,34%</td><td class="neg">-0,45%</td><td class="neg">-0,19%</td><td class="neg">-0,49%</td><td class="just">CAC 40 -0,43% à 8310, Europe ouvre en hausse (+0,77% attendu CAC) puis recule, secteurs banques +1,23% et tech +1,13% mais toile de fond très attentiste avant décisions Fed et BCE.</td></tr>
+<tr><td>PAEEM</td><td class="neg">-0,14%</td><td>-2</td><td class="neg">-0,22%</td><td class="neg">-0,71%</td><td class="neg">-0,91%</td><td class="neg">-1,24%</td><td class="neg">-1,84%</td><td class="just">Marché émergent sous pression: contraction Q3 Japon -0,8% annualisé, yen s'affaiblit (USD/JPY +0,38%), Tencent/Alibaba réduisent budgets IA suite restrictions export US, risques géopolitiques Moyen-Orient (attaque tanker qatari).</td></tr>
+<tr><td>PTPXE</td><td class="neg">-0,11%</td><td>-3</td><td class="neg">-0,23%</td><td class="neg">-0,36%</td><td class="neg">-0,66%</td><td class="neg">-0,39%</td><td class="neg">-1,29%</td><td class="just">PIB Japon Q3 révisé à -0,8% annualisé (récession, première en 4 trimestres), yen s'affaiblit (USD/JPY 160,78 puis 160,43), consommation faible, pression durable sur actifs Japon.</td></tr>
+<tr><td>RS2K</td><td class="neg">-0,01%</td><td>-2</td><td class="neg">-0,09%</td><td class="neg">-0,08%</td><td class="neg">-0,28%</td><td class="neg">-0,02%</td><td class="neg">-0,62%</td><td class="just">Russell 2000 -1,7% hier (pire perf parmi indices US majeurs), tech small-caps pressée (semiconducteurs -4% sur 5j vs S&P500 -1,7%), volatilité Fed pesant sur growth specs.</td></tr>
+<tr><td>PUST</td><td class="neg">-0,04%</td><td>-1</td><td class="neg">-0,08%</td><td class="neg">-0,49%</td><td class="neg">-0,59%</td><td class="neg">-1,10%</td><td class="neg">-1,40%</td><td class="just">Nasdaq-100 +0,84% ce jour (rebond tech), mais perte momentum après chute Tesla -10,4% (fusion SpaceX annulée), Nvidia -5,7% (10-Q retardé), attente Fed demain pressante.</td></tr>
+</table>
+<h3>Sectoriels — suivi seul</h3>
+<table class="sect">
+<tr><th>Ticker</th><th>Quant J+1</th><th>News</th><th>Préd. J+1</th><th>Quant J+5</th><th>Préd. J+5</th><th>Quant EOY</th><th>Préd. EOY</th><th>Justification du score news</th></tr>
+<tr><td>EXA1</td><td class="neg">-0,12%</td><td>+0</td><td class="neg">-0,12%</td><td class="neg">-0,90%</td><td class="neg">-0,90%</td><td class="neg">-1,91%</td><td class="neg">-1,91%</td><td class="just">Banques zone euro +1,23% ce jour, mais secteur bancaire reste sensible à trajectoire des taux Fed et BCE; risques de rendements obligataires français en recul (anticipations budgétaires) et incertitudes politiques.</td></tr>
+<tr><td>STEC</td><td class="neg">-0,26%</td><td>-2</td><td class="neg">-0,34%</td><td class="neg">-1,16%</td><td class="neg">-1,35%</td><td class="neg">-2,03%</td><td class="neg">-2,63%</td><td class="just">Tech Europe +1,13% ce jour mais rebond technique fragile après reculs lourds, semiconcteurs world -4,0% sur 5j (PHLX), risques structurels sur viabilité croissance IA, Nvidia Anthropic en difficulté.</td></tr>
+<tr><td>DEFS</td><td class="neg">-0,23%</td><td>+1</td><td class="neg">-0,19%</td><td class="neg">-0,07%</td><td class="pos">+0,03%</td><td class="pos">+1,02%</td><td class="pos">+1,32%</td><td class="just">Deutsche Bank analyse favorablement défense européenne: croissance solide perspectives, EIB +5 banques lancent €500M fonds défense 2027, géopolitique Moyen-Orient et Ukraine soutient le secteur sur medium terme.</td></tr>
+<tr><td>SMH</td><td class="pos">+0,26%</td><td>-3</td><td class="pos">+0,14%</td><td class="neg">-0,79%</td><td class="neg">-1,09%</td><td class="neg">-3,30%</td><td class="neg">-4,20%</td><td class="just">Indices semiconducteurs -4,0% sur 5j (8992 PHLX), Nvidia -5,7% hier, préoccupations viabilité IA, retards productifs (10-Q Nvidia), export controls US resserrent (Tencent/Alibaba pivotent vers fournisseurs chinois), supply chain désynchronisée.</td></tr>
+<tr><td>GOAI</td><td class="neg">-0,43%</td><td>-2</td><td class="neg">-0,51%</td><td class="neg">-1,10%</td><td class="neg">-1,30%</td><td class="neg">-1,11%</td><td class="neg">-1,71%</td><td class="just">Robotique/IA monde sous pression: Anthropic -7% (CEO halte IA, NSA risks, panne Claude), doutes croissance IA commercial, valoriations repricing, packaging semiconducteurs goulot structurel, inflation R&D.</td></tr>
+</table>
+<h2>4. Modifications du modèle appliquées à cette exécution</h2>
+<p><span class="badge ok">REJETE_VALIDATION</span></p>
+<div class="calib">Auto-calibration : candidat REJETÉ. L'ajustement proposé (momentum 20 s, -0,0250) améliorait l'échantillon d'apprentissage mais le gain sur l'échantillon de validation (51,8 % → 52,1 % de hit ratio J+1) reste sous le seuil de significativité de 0,3 pt : indiscernable du bruit. Poids inchangés.</div>
+<table>
+<tr><th>Métrique</th><th>Apprentissage (70 % anciens)</th><th>Validation (30 % récents)</th></tr>
+<tr><td>Hit ratio J+1</td><td>52,2%</td><td>51,8%</td></tr>
+<tr><td>Hit ratio J+5</td><td>53,2%</td><td>48,6%</td></tr>
+<tr><td>Observations J+1</td><td>3559</td><td>1539</td></tr>
+</table>
+<p class="small">Hit ratio des prédictions <em>réellement publiées</em> sur les 120 dernières observations : <strong>51,7 %</strong>. Cet indicateur pilote le mécanisme de rollback.</p>
+<p class="small">Garde-fous actifs : seuil de 20 séances évaluées par ticker · pas maximal de 5 % par exécution · borne dure de ±30 % autour des poids v1 · validation walk-forward obligatoire · rollback si le hit ratio live perd plus de 5 pt sur 10 séances.</p>
+<h2>5. Résumé de l'actualité du jour</h2>
+<p><strong>Climat macroéconomique : attentisme pré-Fed dominent</strong></p><p>Les marchés avancent prudemment avant le verdict de la Fed, le CAC 40 cédant 0,43% à 8310 points. Le S&P 500 a certes grimpé 0,48% ce 8 décembre, le rendement 10Y américain côtoyant 5,02%, le WTI gagnant 1,19%, mais après une deuxième séance consécutive baissière lundi (S&P -1%, Nasdaq -1,5%). Une hausse de 25 pb de la Fed est largement anticipée demain mercredi, portant les taux entre 4% et 4,25%.</p><p><strong>Technologie : rebond fragile, structurellement sous pression</strong></p><p>La Bourse de New York a fini en hausse mardi grâce au retour en grâce des valeurs technologiques après les pressions récentes. Le secteur informatique affichait la plus forte hausse du S&P 500 après ses replis récents dus aux inquiétudes sur la viabilité de la croissance IA, Nvidia se stabilisant après quatre jours de recul. Cependant, le Nasdaq-100 a reculé 1,6% lundi et l'indice des semiconducteurs (PHLX) a chuté 4,0% sur cinq séances. Tesla a dégringolé 10,4% après l'annulation des pourparlers de fusion avec SpaceX, Nvidia de 5,7% sur des préoccupations liées à un dépôt tardif.</p><p><strong>Japon : récession constatée, yen affaibli</strong></p><p>Le PIB japonais a reculé de 0,2% t/t en Q3 2026, pire que l'estimation flash plate, marquant la première contraction annualisée (-0,8%) en quatre trimestres. Une contraction plus profonde de l'économie japonaise a probablement affaibli le yen, l'USD/JPY s'élevant à 160,78.</p><p><strong>Défense : momentum européen positif, catalyseur budgétaire majeur</strong></p><p>La Banque européenne d'investissement et cinq autres banques publiques de l'UE ont annoncé un plan d'investissement d'au moins 500 millions d'euros dans deux nouveaux fonds visant à attirer l'investissement privé pour les infrastructures de défense. Deutsche Bank privilégie une approche sélective, les perspectives de croissance de la défense restant solides malgré des valorisations limitantes; les groupes diversifiés et spécialistes de la défense terrestre offrant les opportunités les plus attrayantes.</p><p><strong>Semiconducteurs & IA : resserrement géopolitique et goulots d'étranglement</strong></p><p>La Commission européenne et les Pays-Bas ont soulevé des préoccupations auprès des autorités commerciales américaines sur le MATCH Act proposé qui pourrait restreindre davantage les exportations d'équipements ASML vers la Chine. Tencent, Alibaba et ByteDance réorientent leurs budgets puces IA vers des fournisseurs chinois suite aux nouvelles restrictions export US. Samsung relèverait ses prix DRAM de ~20% en Q4, le HBM et la DRAM serveur menant la hausse.</p><footer>Rapport généré par make_report.py · modèle v2.0 · composante quant strictement déterministe et reproductible (mêmes cours ⇒ mêmes valeurs) ; seule l'attribution du score news comporte une part de jugement, bornée. Ce document est un outil de suivi personnel et ne constitue pas un conseil en investissement.</footer>
+</body>
+</html>
