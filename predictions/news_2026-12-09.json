@@ -1,0 +1,50 @@
+{
+ "WPEA": {
+  "score": 0,
+  "justif": "Marchés mondiaux mitigés à la fermeture du 9 décembre ; aucun catalyseur net après la décision de la Fed."
+ },
+ "PE500": {
+  "score": 0,
+  "justif": "S&P 500 quasi neutre (+0,01%) le 8 décembre ; Fed conforme aux attentes, marchés digèrent les projections de hausse pour 2027."
+ },
+ "PCEU": {
+  "score": 0,
+  "justif": "CAC 40 et DAX stables en début de semaine ; aucune surprise majeure de politique monétaire, ECB prévue le 17 décembre."
+ },
+ "PAEEM": {
+  "score": 1,
+  "justif": "Marchés émergents soutiennent l'IA et les semi-conducteurs ; TSMC 5e fab Arizona, croissance semiconducteurs 130% en 2026."
+ },
+ "PTPXE": {
+  "score": -1,
+  "justif": "TOPIX -0,60% le 8 décembre, baisse semi-conducteurs (Tokyo Electron, Shin-Etsu) sur craintes Nvidia ; yen faible soutient exportateurs."
+ },
+ "RS2K": {
+  "score": 0,
+  "justif": "Russell 2000 peu affecté ; pas de catalyseur spécifique aux small-caps le 10 décembre."
+ },
+ "PUST": {
+  "score": 0,
+  "justif": "Nasdaq-100 neutre ; technologie digère Fed hawkish avec deux hausses projetées 2027, marché stabilisé après chocs."
+ },
+ "EXA1": {
+  "score": -1,
+  "justif": "Banques zone euro affectées par Fed hawkish et hausse de taux projetée (ECB +25pb attendu 17 décembre à 2,75%) ; marge comprimée."
+ },
+ "STEC": {
+  "score": -1,
+  "justif": "Technologie Europe impactée par déclin Nvidia et semi-conducteurs ; révision baisse IA durabilité, Broadcom +1,39% mais secteur affaibli."
+ },
+ "DEFS": {
+  "score": 1,
+  "justif": "Initiatives défense Europe en progression (France-Danemark dissuasion nucléaire 3 déc, France-Pays-Bas 2 déc) ; défense prioritaire géopolitique."
+ },
+ "SMH": {
+  "score": 2,
+  "justif": "Semiconducteurs dopés par croissance 130% en 2026 et demande AI ; Broadcom +97% a/a, TSMC 5e fab confirme accélération équipement."
+ },
+ "GOAI": {
+  "score": 2,
+  "justif": "SEMICON Japan 50e édition 9-11 décembre, focus IA industrielle ; croissance semiconducteurs 2026 portée par mémoire et AI infrastructure."
+ }
+}
