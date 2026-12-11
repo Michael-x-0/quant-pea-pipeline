@@ -1,0 +1,50 @@
+{
+ "WPEA": {
+  "score": -3,
+  "justif": "Indices mondiaux en repli marqué suite à surprise inflation US 3,7% et resserrement Fed à 4,25% ; marchés intègrent craintes de cycle de hausse prolongé."
+ },
+ "PE500": {
+  "score": -4,
+  "justif": "S&P 500 -2,91% après CPI novembre 3,7% et Fed hawkish ; révision à la hausse des taux 2027 (4,6%) renforce cycle restrictif."
+ },
+ "PCEU": {
+  "score": -2,
+  "justif": "Europe -0,27% ; STOXX 600 pénalisé par tech -1,1% mais banques +1,4% ; anticipation BCE hausse jeudi maintient soutien sectoriel."
+ },
+ "PAEEM": {
+  "score": -3,
+  "justif": "Marchés émergents affectés par durcissement Fed et yen apprécié ; Nikkei -3,76% vendredi pèse sur sentiment asiatique."
+ },
+ "PTPXE": {
+  "score": -4,
+  "justif": "Nikkei -3,76%, TOPIX -2,96% ; technologie et semi-conducteurs en baisse marquée ; BOJ hausse 1,5% mercredi 18 déc. peu apaisante."
+ },
+ "RS2K": {
+  "score": -3,
+  "justif": "Russell 2000 impacté par resserrement monétaire prolongé ; petites caps sensibles à hausses taux et cycle restrictif."
+ },
+ "PUST": {
+  "score": -4,
+  "justif": "Nasdaq -3,03% ; semi-conducteurs -4,69%, IA-data center stress (NVIDIA -5,5%) ; dot plot Fed 2027 aggressif."
+ },
+ "EXA1": {
+  "score": -1,
+  "justif": "Banques zone euro +1,4% jeudi ; anticipation hausse BCE contrebalance légèrement impact monétaire ; spreads périphériques élargis mais gérés."
+ },
+ "STEC": {
+  "score": -3,
+  "justif": "Technologie Europe -1,1% et ASML -1,2% ; semi-conducteurs sous pression mondiale ; cycle d'innovation et financement IA fragilisé."
+ },
+ "DEFS": {
+  "score": 1,
+  "justif": "Défense Europe +2,77% jeudi ; tensions géopolitiques persistantes et hausse budgets de sécurité soutiennent le secteur."
+ },
+ "SMH": {
+  "score": -4,
+  "justif": "Semi-conducteurs mondiaux -4,69% (PHI) ; stress financement centres données IA, Nvidia -5,5% ; cycle tech critique."
+ },
+ "GOAI": {
+  "score": -4,
+  "justif": "IA/robotique mondiaux pénalisés par crise financement data centers (NVIDIA -5,5%) et révision Fed cycle 2027 ; données inflation contrastées."
+ }
+}
