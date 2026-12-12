@@ -1,5 +1,5 @@
 {
- "run_date": "2026-12-11",
+ "run_date": "2026-12-12",
  "version_avant": "v2.0",
  "tickers_eligibles": [
   "WPEA",
@@ -40,16 +40,16 @@
   "gain_min_validation": 0.003
  },
  "live": {
-  "hit_ratio_1d": 0.5083333333333333,
-  "n_observations": 120
+  "hit_ratio_1d": 0.5636363636363636,
+  "n_observations": 110
  },
  "train": {
   "avant": {
-   "hit_1d": 0.5234,
-   "hit_5d": 0.5312,
-   "mae_1d": 0.010189896340588783,
-   "n_obs_1d": 3590,
-   "n_obs_5d": 3590,
+   "hit_1d": 0.5237,
+   "hit_5d": 0.5315,
+   "mae_1d": 0.01018730162085276,
+   "n_obs_1d": 3592,
+   "n_obs_5d": 3592,
    "par_ticker": {
     "WPEA": {
      "n": 315,
@@ -87,14 +87,14 @@
      "hit_5d": 0.527
     },
     "EXA1": {
-     "n": 314,
-     "hit_1d": 0.551,
-     "hit_5d": 0.5223
+     "n": 315,
+     "hit_1d": 0.5524,
+     "hit_5d": 0.5238
     },
     "STEC": {
-     "n": 314,
-     "hit_1d": 0.5127,
-     "hit_5d": 0.4363
+     "n": 315,
+     "hit_1d": 0.5143,
+     "hit_5d": 0.4381
     },
     "DEFS": {
      "n": 249,
@@ -113,14 +113,14 @@
     }
    }
   },
-  "objectif_avant": 0.427,
-  "objectif_apres": 0.42985
+  "objectif_avant": 0.42697,
+  "objectif_apres": 0.42982
  },
  "test": {
   "avant": {
-   "hit_1d": 0.5175,
+   "hit_1d": 0.5136,
    "hit_5d": 0.496,
-   "mae_1d": 0.010353403630361729,
+   "mae_1d": 0.010250541701877357,
    "n_obs_1d": 1542,
    "n_obs_5d": 1494,
    "par_ticker": {
@@ -131,7 +131,7 @@
     },
     "PE500": {
      "n": 135,
-     "hit_1d": 0.5778,
+     "hit_1d": 0.5704,
      "hit_5d": 0.5496
     },
     "PCEU": {
@@ -141,7 +141,7 @@
     },
     "PAEEM": {
      "n": 135,
-     "hit_1d": 0.4741,
+     "hit_1d": 0.4667,
      "hit_5d": 0.5115
     },
     "PTPXE": {
@@ -156,7 +156,7 @@
     },
     "PUST": {
      "n": 135,
-     "hit_1d": 0.5259,
+     "hit_1d": 0.5185,
      "hit_5d": 0.5725
     },
     "EXA1": {
@@ -166,17 +166,17 @@
     },
     "STEC": {
      "n": 135,
-     "hit_1d": 0.5259,
+     "hit_1d": 0.5185,
      "hit_5d": 0.4046
     },
     "DEFS": {
      "n": 107,
-     "hit_1d": 0.4486,
+     "hit_1d": 0.4393,
      "hit_5d": 0.3689
     },
     "SMH": {
      "n": 132,
-     "hit_1d": 0.4773,
+     "hit_1d": 0.4697,
      "hit_5d": 0.4922
     },
     "GOAI": {
@@ -187,9 +187,9 @@
    }
   },
   "apres": {
-   "hit_1d": 0.5208,
+   "hit_1d": 0.5169,
    "hit_5d": 0.4967,
-   "mae_1d": 0.010355267338008617,
+   "mae_1d": 0.010252286777752967,
    "n_obs_1d": 1542,
    "n_obs_5d": 1494,
    "par_ticker": {
@@ -200,7 +200,7 @@
     },
     "PE500": {
      "n": 135,
-     "hit_1d": 0.5778,
+     "hit_1d": 0.5704,
      "hit_5d": 0.5115
     },
     "PCEU": {
@@ -210,7 +210,7 @@
     },
     "PAEEM": {
      "n": 135,
-     "hit_1d": 0.4741,
+     "hit_1d": 0.4667,
      "hit_5d": 0.4885
     },
     "PTPXE": {
@@ -225,7 +225,7 @@
     },
     "PUST": {
      "n": 135,
-     "hit_1d": 0.5185,
+     "hit_1d": 0.5111,
      "hit_5d": 0.5878
     },
     "EXA1": {
@@ -235,17 +235,17 @@
     },
     "STEC": {
      "n": 135,
-     "hit_1d": 0.5259,
+     "hit_1d": 0.5185,
      "hit_5d": 0.4046
     },
     "DEFS": {
      "n": 107,
-     "hit_1d": 0.4673,
+     "hit_1d": 0.4579,
      "hit_5d": 0.3786
     },
     "SMH": {
      "n": 132,
-     "hit_1d": 0.4848,
+     "hit_1d": 0.4773,
      "hit_5d": 0.5
     },
     "GOAI": {
@@ -255,8 +255,8 @@
     }
    }
   },
-  "objectif_avant": 0.40778,
-  "objectif_apres": 0.40998
+  "objectif_avant": 0.40613,
+  "objectif_apres": 0.40833
  },
  "poids_avant": {
   "W_MOM20": 0.5,
@@ -286,5 +286,5 @@
   "W_MOM20": -0.025
  },
  "decision": "REJETE_VALIDATION",
- "resume_rapport": "Auto-calibration : candidat REJETÉ. L'ajustement proposé (momentum 20 s, -0,0250) améliorait l'échantillon d'apprentissage mais le gain sur l'échantillon de validation (51,7 % → 52,1 % de hit ratio J+1) reste sous le seuil de significativité de 0,3 pt : indiscernable du bruit. Poids inchangés."
+ "resume_rapport": "Auto-calibration : candidat REJETÉ. L'ajustement proposé (momentum 20 s, -0,0250) améliorait l'échantillon d'apprentissage mais le gain sur l'échantillon de validation (51,4 % → 51,7 % de hit ratio J+1) reste sous le seuil de significativité de 0,3 pt : indiscernable du bruit. Poids inchangés."
 }
