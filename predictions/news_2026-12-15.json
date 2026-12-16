@@ -1,50 +1,50 @@
 {
  "WPEA": {
   "score": -1,
-  "justif": "Marché mondial en repli : Nikkei -0,8%, Shanghai -0,1%, Hang Seng -0,9%, CAC40 -0,52% ; technologie et IA pénalisées globalement."
+  "justif": "Marché mondial en repli (-1,2% S&P 500 et Nasdaq), tension hausse des taux Fed et déception IA, sans catalyseur spécifique à l'indice monde."
  },
  "PE500": {
   "score": -2,
-  "justif": "S&P 500 -1,15% à 6984,58 points ; indices US tous en baisse, pénalisés par semiconducteurs et inquiétudes sur ROI IA ; coûts financement IA à $232 Mds."
+  "justif": "S&P 500 en correction (-1,2%) avec inquiétudes persistantes sur valorisations IA et arrêt projet Nscale, rotation sectorielle identifiable."
  },
  "PCEU": {
-  "score": -1,
-  "justif": "Bourses européennes dans le rouge (CAC -0,52%, contrats FTSE -0,1%) ; secteur bancaire pénalisé par décision FCA britannique sur financement auto ; technologie faible."
+  "score": 0,
+  "justif": "Europe inchangée après gains matinaux perdus; risques équilibrés entre hausse Fed et stabilité politique, pas de catalyseur net."
  },
  "PAEEM": {
-  "score": -2,
-  "justif": "Marchés émergents affectés par retrait IA global : Hang Seng -0,9%, Shanghai -0,1% ; TSMC -4,74% le 11/12 sur craintes de demande IA ; CoWoS tendu."
+  "score": 1,
+  "justif": "Marchés émergents asiatiques sous pression malgré force TSMC; Japon annonce 16.000 Mds ¥ défense 2026-2031, biais léger positif géopolitique."
  },
  "PTPXE": {
-  "score": -1,
-  "justif": "Nikkei -0,8%, TOPIX -0,77% le 15/12 ; yen anticipe hausse BoJ 25pb le 17/18 déc (1,5%), supportant devise mais pesant sur exportateurs."
+  "score": 0,
+  "justif": "Tokyo -0,83% mais soutien potentiel du plan de défense japonais de 92 Mds€; risques et opportunités équilibrés à court terme."
  },
  "RS2K": {
   "score": -1,
-  "justif": "Russell 2000 en phase corrective avec marché US global ; petites caps moins résilientes face aux tensions macro et regain d'appréhensions IA."
+  "justif": "Russell 2000 -0,97%, contraction modérée reflétant nervosité générale US sur IA/taux sans choc sectoriel petites caps."
  },
  "PUST": {
   "score": -2,
-  "justif": "Nasdaq-100 -1,37% (le 14), Philadelphia Semiconductor -3% ; NVIDIA ATD (annual trading day low) ; indice technologique lourdement pénalisé par doutes ROI IA."
+  "justif": "Nasdaq 100 -1,18% et chipmakers -3,1% (Nvidia -3%), contraction technologique majeure dominée par doutes IA et arrêt Nscale."
  },
  "EXA1": {
   "score": -2,
-  "justif": "Banques zone euro sous pression : FCA abandonne indemnisation financement auto, nouvelles erreurs, perte de confiance ; taux BCE +25pb attendu le 17/12 complique marge."
+  "justif": "Banques zone euro sous pression générale (-2,3% secteur); préoccupations cyberattaques sur institutions financières, sans annonce réglementaire nouvelle."
  },
  "STEC": {
   "score": -2,
-  "justif": "Tech Europe en ligne avec baisse globale ; semiconducteurs et IA font recul généralisé ; incertitude sur capex IA/ROI pèse sur évaluations technologiques."
+  "justif": "Technologie Europe suit baisse mondiale (-2% secteur tech US); chipmakers affectés par révision IA et risque demand slowdown."
  },
  "DEFS": {
-  "score": 0,
-  "justif": "Pas de catalyseur défense net ; tensions géopolitiques persistantes au Moyen-Orient compensées par manque de rupture majeure ou annonce défense significative."
+  "score": 1,
+  "justif": "Annonce Japon : +16.000 Mds ¥ budgété défense sur 5 ans (92 Mds€) ; catalyseur géopolitique modéré favorable secteur défense."
  },
  "SMH": {
   "score": -3,
-  "justif": "Semiconducteurs en chute : PhilSEM -3%, NVIDIA ATD ; coûts financement IA et doutes rentabilité chocs majeurs ; Nvidia délai paiement Amazon reporté 1 an aggrave sentiment."
+  "justif": "Semiconducteurs -3,1% suite arrêt Nscale+doutes IA; Nvidia -3% min mai; mais TSMC revenues +63,5% nov+CEO dit demand 'far above supply'."
  },
  "GOAI": {
-  "score": -2,
-  "justif": "IA/Robotique monde affectés par regain d'appréhension sur rentabilité investissements IA et coûts infrastructure $232 Mds ; révision baisse objectifs S&P 500 par Jefferies."
+  "score": -1,
+  "justif": "IA/robotique monde affectés par débat valuations (-1% flux général); TSMC fort mais oracle après-heures limite baisse, biais faiblement négatif."
  }
 }
