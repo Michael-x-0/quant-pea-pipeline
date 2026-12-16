@@ -1,0 +1,19 @@
+[
+ {
+  "version": "v2.0",
+  "poids": {
+   "W_MOM20": 0.5,
+   "W_MOM60": 0.5,
+   "W_MR": -0.15,
+   "W_RSI": -0.1,
+   "W_EOY_MOM": 0.6,
+   "W_EOY_BASE": 0.4,
+   "W_EOY_MR": 0.5,
+   "CLIP_1D": 1.5,
+   "CLIP_5D": 1.5,
+   "CLIP_EOY": 2.0
+  },
+  "date": "2026-08-11",
+  "live_hit_ratio_au_moment_du_changement": 0.5277777777777778
+ }
+]

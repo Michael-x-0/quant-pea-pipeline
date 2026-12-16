@@ -1,50 +1,50 @@
 {
  "WPEA": {
-  "score": -1,
-  "justif": "Marché mondial en repli (-1,2% S&P 500 et Nasdaq), tension hausse des taux Fed et déception IA, sans catalyseur spécifique à l'indice monde."
+  "score": -2,
+  "justif": "Indices mondiaux en repli -1,2% (S&P 500 -1,3%, Dow -1,6%, Nikkei -1,1%), tech en baisse, correction 10,7% depuis octobre."
  },
  "PE500": {
-  "score": -2,
-  "justif": "S&P 500 en correction (-1,2%) avec inquiétudes persistantes sur valorisations IA et arrêt projet Nscale, rotation sectorielle identifiable."
+  "score": -3,
+  "justif": "S&P 500 en correction -10,7% depuis pic octobre, effondrements séances successives, rendements US 10Y à 4,87% pèsent sur valorisations."
  },
  "PCEU": {
-  "score": 0,
-  "justif": "Europe inchangée après gains matinaux perdus; risques équilibrés entre hausse Fed et stabilité politique, pas de catalyseur net."
+  "score": -2,
+  "justif": "Eurostoxx -1,06%, CAC -1,12%, DAX -0,77%, dollar EUR/USD 1,0735 (21 mois bas), poids devise négatif pour exportateurs."
  },
  "PAEEM": {
-  "score": 1,
-  "justif": "Marchés émergents asiatiques sous pression malgré force TSMC; Japon annonce 16.000 Mds ¥ défense 2026-2031, biais léger positif géopolitique."
+  "score": -2,
+  "justif": "Marchés émergents sous pression, Hang Seng -1,1%, données chinoises décevantes (ventes +0,5% a/a, production 4,6%), Shanghai -0,2%."
  },
  "PTPXE": {
-  "score": 0,
-  "justif": "Tokyo -0,83% mais soutien potentiel du plan de défense japonais de 92 Mds€; risques et opportunités équilibrés à court terme."
+  "score": -1,
+  "justif": "Nikkei -1,1% (perte gains lundi +1,9%), Japon faible, USD/JPY 162 (pressions intervention), BoJ décision attendue 18 déc. (25bp hike probable)."
  },
  "RS2K": {
-  "score": -1,
-  "justif": "Russell 2000 -0,97%, contraction modérée reflétant nervosité générale US sur IA/taux sans choc sectoriel petites caps."
+  "score": -2,
+  "justif": "Russell 2000 -1,3% (correction 10% depuis pic), petite cap affectée par aversion risque tech et forte hausse dollar (DXY +8e semaines consécutives)."
  },
  "PUST": {
-  "score": -2,
-  "justif": "Nasdaq 100 -1,18% et chipmakers -3,1% (Nvidia -3%), contraction technologique majeure dominée par doutes IA et arrêt Nscale."
+  "score": -4,
+  "justif": "Nasdaq 100 -0,86%, Nasdaq -0,87%, semi-conducteurs -3,07% (SOX), Nvidia -3,63%, ventes IA minent confiance, correction aggressive."
  },
  "EXA1": {
   "score": -2,
-  "justif": "Banques zone euro sous pression générale (-2,3% secteur); préoccupations cyberattaques sur institutions financières, sans annonce réglementaire nouvelle."
+  "justif": "Banques zone euro sous pression (-1,1% secteur), nervosité géopolitique BCE (tests résistance 110 banques 2026), tension USD."
  },
  "STEC": {
-  "score": -2,
-  "justif": "Technologie Europe suit baisse mondiale (-2% secteur tech US); chipmakers affectés par révision IA et risque demand slowdown."
+  "score": -4,
+  "justif": "Tech Europe chute -3,07%, Nikkei Taiwan -2,5%, Kospi Séoul -4,2% sous 5000, panique IA et déstockage puces global."
  },
  "DEFS": {
-  "score": 1,
-  "justif": "Annonce Japon : +16.000 Mds ¥ budgété défense sur 5 ans (92 Mds€) ; catalyseur géopolitique modéré favorable secteur défense."
+  "score": 0,
+  "justif": "Défense Europe mixte : tensions géopolitiques soutiennent, mais marchés actions généraux en fuite, dépenses défense 2026 pas catalyseur immédiat."
  },
  "SMH": {
-  "score": -3,
-  "justif": "Semiconducteurs -3,1% suite arrêt Nscale+doutes IA; Nvidia -3% min mai; mais TSMC revenues +63,5% nov+CEO dit demand 'far above supply'."
+  "score": -4,
+  "justif": "Semi-conducteurs mondiaux chutent (-3,07% SOX, Samsung/SK Hynix baisse Séoul), craintes saturation IA, déstockage massif après rallye 2025-2026."
  },
  "GOAI": {
-  "score": -1,
-  "justif": "IA/robotique monde affectés par débat valuations (-1% flux général); TSMC fort mais oracle après-heures limite baisse, biais faiblement négatif."
+  "score": -3,
+  "justif": "IA/robotique en fuite brutale : ventes liées IA réduites après frénésie 2025, révision attentes H2 2026, Nvidia -3,63% donne le ton."
  }
 }
