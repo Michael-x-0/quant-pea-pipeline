@@ -1,0 +1,50 @@
+{
+ "WPEA": {
+  "score": 2,
+  "justif": "Indices mondiaux en hausse portés par rebound tech (+3% Nasdaq, puces +5-6%) et AI deal Apple-Micron, partiellement compensé par PMI faibles en Eurozone et décisions BCE/BoE mitigées."
+ },
+ "PE500": {
+  "score": 3,
+  "justif": "S&P 500 rebond +1,17% en clôture 16/12 et +2,64% intraday 17/12 ; Nasdaq +3,5% ; accords semiconducteurs (Apple $8,5Mds Micron, Wolfspeed +35%) et PMI USA modérés justifient catalyseur significatif."
+ },
+ "PCEU": {
+  "score": 1,
+  "justif": "Indices européens rebondissent (+1,2% EuroStoxx50, DAX +1,1%) portés par tech (+3,28%) et secteur bancaire (+1,66%), mais BCE relève taux pour 3e fois et PMI composite zone euro ralentit à 51,3 (faible)."
+ },
+ "PAEEM": {
+  "score": 2,
+  "justif": "Nikkei +2,65% sur rebound semiconducteurs asiatiques (Advantest, Tokyo Electron, Kioxia) et accords chips US-Chine ; Taiex +3,8% ; contrôlé par craintes IA persistantes et BoJ attendue à +25pb demain."
+ },
+ "PTPXE": {
+  "score": 2,
+  "justif": "TOPIX +1,80% 16/12 sur rebound tech semiconduteurs régional (Tokyo Electron leader) ; anticipation BoJ hausse à 1,50% vendredi freine l'optimisme, USD/JPY proche 162 en volatilité."
+ },
+ "RS2K": {
+  "score": 1,
+  "justif": "Russell 2000 bénéficie du rebond large US (+1,17% S&P500) mais l'indice de petites caps reste exposé aux incertitudes de taux Fed et préférences pour large-cap tech."
+ },
+ "PUST": {
+  "score": 3,
+  "justif": "Nasdaq-100 surperformance majeure : +3,5% intraday 17/12, Nvidia +10% sur chip export optimism et deals Apple-Micron, accord US-Chine coopération puces dopent mega-cap tech."
+ },
+ "EXA1": {
+  "score": 1,
+  "justif": "Secteur bancaire zone euro +1,66% sur anticipation BCE et hausse taux (+25pb à 2,75%), mais PMI composite faible à 51,3 et crédits futurs en berne limitent clan."
+ },
+ "STEC": {
+  "score": 3,
+  "justif": "Technologie Europe +3,28% sur rebond puces global et AI deals majeurs (Apple-Micron, accord US-Chine), accords structurants pour semiconducteurs/IA catalyseur significatif intraday."
+ },
+ "DEFS": {
+  "score": 1,
+  "justif": "Secteur défense Europe observé : tensions Moyen-Orient (attaques tankers) soutiennent pétrole +1,6-3%, mais rebond tech limite les mouvements défensifs aujourd'hui."
+ },
+ "SMH": {
+  "score": 3,
+  "justif": "Semiconductor Index mondial +5-6% 16/12 ; Apple $8,5Mds Micron, Wolfspeed +35%, accord US-Chine puces, Nvidia +10% ; catalyseur significatif pour VanEck Semiconductors."
+ },
+ "GOAI": {
+  "score": 3,
+  "justif": "IA/Robotique monde dopée par Apple-Micron deal $8,5Mds (HBM/mémoire AI), accords US-Chine coopération puces, Nvidia +10% leadership IA ; optimisme AI deal majeur."
+ }
+}

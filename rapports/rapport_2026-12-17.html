@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Rapport PEA — 2026-12-17</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Arial, sans-serif; max-width: 1060px; margin: 30px auto; padding: 0 20px; color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.5em; border-bottom: 3px solid #1a4d8f; padding-bottom: 10px; }
+  h2 { font-size: 1.15em; color: #1a4d8f; margin-top: 34px; border-bottom: 1px solid #ddd; padding-bottom: 6px; }
+  h3 { font-size: 1.0em; color: #333; margin-top: 22px; }
+  table { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: 0.92em; }
+  th, td { border: 1px solid #ddd; padding: 6px 9px; text-align: right; }
+  th { background: #1a4d8f; color: #fff; text-align: center; }
+  td:first-child, th:first-child { text-align: left; font-weight: 600; }
+  tr:nth-child(even) { background: #f6f8fb; }
+  .pos { color: #0a7a2f; font-weight: 600; }
+  .neg { color: #b3221e; font-weight: 600; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 0.85em; font-weight: 600; }
+  .ok { background: #dff3e3; color: #0a7a2f; }
+  .nok { background: #fbe0df; color: #b3221e; }
+  .note { background: #fff8e1; border-left: 4px solid #f0ad4e; padding: 10px 14px; margin: 14px 0; font-size: 0.93em; }
+  .reserve { background: #fdeceb; border-left: 4px solid #b3221e; padding: 10px 14px; margin: 14px 0; font-size: 0.93em; }
+  .calib { background: #eef4fb; border-left: 4px solid #1a4d8f; padding: 10px 14px; margin: 14px 0; font-size: 0.93em; }
+  .sect th { background: #6b4d8f; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #ddd; font-size: 0.85em; color: #555; }
+  .small { font-size: 0.85em; color: #555; }
+  td.just { text-align: left; font-weight: 400; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<h1>📊 Rapport PEA — 2026-12-17</h1>
+<p class="small">Analyste quotidien automatisé — modèle <strong>v2.1</strong>. Univers : 7 ETF socle (éligibles PEA, hors scope PAD) + 5 ETF sectoriels <strong>en suivi seul</strong>. Données Boursorama EOD, clôture Euronext définitive.</p>
+<div class="reserve"><strong>Statut PAD des lignes sectorielles.</strong> Les cinq ETF sectoriels (EXA1, STEC, DEFS, SMH, HLT) sont des fonds sectoriels au sens des critères PAD : ils sont <strong>en scope</strong> et ne sont pas investissables par Michael sans autorisation préalable. Ils figurent ici à titre de suivi de marché uniquement — aucun avis d'investissement personnel n'est formulé sur ces lignes.</div>
+<h2>1. Cours et variations exactes (source : dataset local)</h2>
+<h3>Socle — investissable</h3>
+<table>
+<tr><th>Ticker</th><th>Close</th><th>Var 1J</th><th>Var 5J</th><th>YTD</th><th>Var 1 an</th><th>RSI14</th><th>Z20</th><th>Vol. 20j ann.</th></tr>
+<tr><td>WPEA</td><td>6,997</td><td class="pos">+2,97%</td><td class="pos">+0,75%</td><td class="pos">+14,32%</td><td class="pos">+11,16%</td><td>51,2</td><td>0,15</td><td>20,1%</td></tr>
+<tr><td>PE500</td><td>53,070</td><td class="pos">+3,51%</td><td class="pos">+0,95%</td><td class="pos">+9,54%</td><td class="pos">+7,36%</td><td>48,4</td><td>-0,10</td><td>23,5%</td></tr>
+<tr><td>PCEU</td><td>39,470</td><td class="pos">+1,22%</td><td class="neg">-1,09%</td><td class="pos">+10,31%</td><td class="pos">+6,50%</td><td>42,8</td><td>-0,94</td><td>13,4%</td></tr>
+<tr><td>PAEEM</td><td>33,775</td><td class="pos">+3,81%</td><td class="pos">+1,69%</td><td class="pos">+17,81%</td><td class="pos">+10,86%</td><td>53,2</td><td>0,49</td><td>33,3%</td></tr>
+<tr><td>PTPXE</td><td>39,000</td><td class="pos">+3,13%</td><td class="pos">+1,54%</td><td class="pos">+21,84%</td><td class="pos">+13,76%</td><td>53,2</td><td>0,33</td><td>20,0%</td></tr>
+<tr><td>RS2K</td><td>375,290</td><td class="pos">+2,93%</td><td class="pos">+0,39%</td><td class="pos">+17,95%</td><td class="pos">+8,29%</td><td>50,7</td><td>-0,13</td><td>20,1%</td></tr>
+<tr><td>PUST</td><td>102,000</td><td class="pos">+4,92%</td><td class="pos">+3,53%</td><td class="pos">+17,54%</td><td class="pos">+15,35%</td><td>58,0</td><td>1,45</td><td>33,0%</td></tr>
+</table>
+<h3>Sectoriels — suivi seul</h3>
+<table class="sect">
+<tr><th>Ticker</th><th>Close</th><th>Var 1J</th><th>Var 5J</th><th>YTD</th><th>Var 1 an</th><th>RSI14</th><th>Z20</th><th>Vol. 20j ann.</th></tr>
+<tr><td>EXA1</td><td>18,216</td><td class="pos">+2,07%</td><td class="neg">-1,76%</td><td class="pos">+6,84%</td><td class="pos">+3,67%</td><td>39,9</td><td>-1,23</td><td>25,7%</td></tr>
+<tr><td>STEC</td><td>7,332</td><td class="pos">+2,69%</td><td class="pos">+2,83%</td><td class="pos">+15,14%</td><td class="pos">+4,72%</td><td>53,9</td><td>1,49</td><td>22,9%</td></tr>
+<tr><td>DEFS</td><td>5,946</td><td class="pos">+0,07%</td><td class="neg">-3,54%</td><td class="pos">+5,73%</td><td class="neg">-9,74%</td><td>54,2</td><td>0,28</td><td>24,6%</td></tr>
+<tr><td>SMH</td><td>82,154</td><td class="pos">+8,92%</td><td class="pos">+9,14%</td><td class="pos">+55,07%</td><td class="pos">+35,61%</td><td>58,1</td><td>1,87</td><td>64,9%</td></tr>
+<tr><td>GOAI</td><td>142,520</td><td class="pos">+5,45%</td><td class="pos">+5,21%</td><td class="pos">+26,45%</td><td class="pos">+25,06%</td><td>59,9</td><td>1,51</td><td>40,8%</td></tr>
+</table>
+<h2>2. Bilan des prédictions passées (auto-évaluation)</h2>
+<p class="small">Comparaison des prédictions J+1 faites le 2026-12-15 vs réalisé exact du dataset. Univers évalué : 12 tickers (socle + sectoriel).</p>
+<table>
+<tr><th>Ticker</th><th>Prédit %</th><th>Réalisé %</th><th>Erreur (pts)</th><th>Direction</th></tr>
+<tr><td>WPEA</td><td>+0,09</td><td>+2,97</td><td>+2,88</td><td><span class="badge ok">OUI</span></td></tr>
+<tr><td>PE500</td><td>+0,06</td><td>+3,51</td><td>+3,45</td><td><span class="badge ok">OUI</span></td></tr>
+<tr><td>PCEU</td><td>+0,11</td><td>+1,22</td><td>+1,11</td><td><span class="badge ok">OUI</span></td></tr>
+<tr><td>PAEEM</td><td>+0,00</td><td>+3,81</td><td>+3,81</td><td><span class="badge ok">OUI</span></td></tr>
+<tr><td>PTPXE</td><td>+0,09</td><td>+3,13</td><td>+3,05</td><td><span class="badge ok">OUI</span></td></tr>
+<tr><td>RS2K</td><td>+0,14</td><td>+2,93</td><td>+2,80</td><td><span class="badge ok">OUI</span></td></tr>
+<tr><td>PUST</td><td>-0,15</td><td>+4,92</td><td>+5,07</td><td><span class="badge nok">NON</span></td></tr>
+<tr><td>EXA1</td><td>+0,25</td><td>+2,07</td><td>+1,83</td><td><span class="badge ok">OUI</span></td></tr>
+<tr><td>STEC</td><td>-0,28</td><td>+2,69</td><td>+2,97</td><td><span class="badge nok">NON</span></td></tr>
+<tr><td>DEFS</td><td>+0,17</td><td>+0,07</td><td>-0,10</td><td><span class="badge ok">OUI</span></td></tr>
+<tr><td>SMH</td><td>-0,57</td><td>+8,92</td><td>+9,49</td><td><span class="badge nok">NON</span></td></tr>
+<tr><td>GOAI</td><td>-0,20</td><td>+5,45</td><td>+5,66</td><td><span class="badge nok">NON</span></td></tr>
+</table>
+<p><strong>8/12 directions correctes</strong> &middot; erreur moyenne signée <strong>+3,50 pt</strong> &middot; erreur absolue moyenne <strong>3,52 pt</strong>.</p><h2>3. Prédictions — J+1 / J+5 / fin d'année</h2>
+<p class="small">Valeur unique = signal quant déterministe + overlay news borné. Échelle news <strong>[-5, +5]</strong> (élargie le 11/08/2026) · J+1 : quant + score×0,04 · J+5 : quant + score×0,10 · EOY : quant + score×0,30. Influence maximale des news : ±0,20 pt (J+1), ±0,50 pt (J+5), ±1,50 pt (EOY) — identique à la v1 malgré l'échelle élargie. Barème : config/news_scale.md</p>
+<h3>Socle</h3>
+<table>
+<tr><th>Ticker</th><th>Quant J+1</th><th>News</th><th>Préd. J+1</th><th>Quant J+5</th><th>Préd. J+5</th><th>Quant EOY</th><th>Préd. EOY</th><th>Justification du score news</th></tr>
+<tr><td>WPEA</td><td class="pos">+0,01%</td><td>+2</td><td class="pos">+0,09%</td><td class="pos">+0,12%</td><td class="pos">+0,32%</td><td class="pos">+0,28%</td><td class="pos">+0,88%</td><td class="just">Indices mondiaux en hausse portés par rebound tech (+3% Nasdaq, puces +5-6%) et AI deal Apple-Micron, partiellement compensé par PMI faibles en Eurozone et décisions BCE/BoE mitigées.</td></tr>
+<tr><td>PE500</td><td class="neg">-0,02%</td><td>+3</td><td class="pos">+0,10%</td><td class="neg">-0,17%</td><td class="pos">+0,13%</td><td class="neg">-0,12%</td><td class="pos">+0,78%</td><td class="just">S&P 500 rebond +1,17% en clôture 16/12 et +2,64% intraday 17/12 ; Nasdaq +3,5% ; accords semiconducteurs (Apple $8,5Mds Micron, Wolfspeed +35%) et PMI USA modérés justifient catalyseur significatif.</td></tr>
+<tr><td>PCEU</td><td class="pos">+0,16%</td><td>+1</td><td class="pos">+0,20%</td><td class="pos">+0,45%</td><td class="pos">+0,55%</td><td class="pos">+0,51%</td><td class="pos">+0,81%</td><td class="just">Indices européens rebondissent (+1,2% EuroStoxx50, DAX +1,1%) portés par tech (+3,28%) et secteur bancaire (+1,66%), mais BCE relève taux pour 3e fois et PMI composite zone euro ralentit à 51,3 (faible).</td></tr>
+<tr><td>PAEEM</td><td class="neg">-0,10%</td><td>+2</td><td class="neg">-0,02%</td><td class="neg">-0,03%</td><td class="pos">+0,17%</td><td class="pos">+0,26%</td><td class="pos">+0,86%</td><td class="just">Nikkei +2,65% sur rebound semiconducteurs asiatiques (Advantest, Tokyo Electron, Kioxia) et accords chips US-Chine ; Taiex +3,8% ; contrôlé par craintes IA persistantes et BoJ attendue à +25pb demain.</td></tr>
+<tr><td>PTPXE</td><td class="pos">+0,01%</td><td>+2</td><td class="pos">+0,09%</td><td class="pos">+0,23%</td><td class="pos">+0,43%</td><td class="pos">+0,46%</td><td class="pos">+1,06%</td><td class="just">TOPIX +1,80% 16/12 sur rebound tech semiconduteurs régional (Tokyo Electron leader) ; anticipation BoJ hausse à 1,50% vendredi freine l'optimisme, USD/JPY proche 162 en volatilité.</td></tr>
+<tr><td>RS2K</td><td class="pos">+0,09%</td><td>+1</td><td class="pos">+0,13%</td><td class="pos">+0,41%</td><td class="pos">+0,51%</td><td class="pos">+0,57%</td><td class="pos">+0,87%</td><td class="just">Russell 2000 bénéficie du rebond large US (+1,17% S&P500) mais l'indice de petites caps reste exposé aux incertitudes de taux Fed et préférences pour large-cap tech.</td></tr>
+<tr><td>PUST</td><td class="neg">-0,38%</td><td>+3</td><td class="neg">-0,26%</td><td class="neg">-0,57%</td><td class="neg">-0,27%</td><td class="neg">-0,04%</td><td class="pos">+0,86%</td><td class="just">Nasdaq-100 surperformance majeure : +3,5% intraday 17/12, Nvidia +10% sur chip export optimism et deals Apple-Micron, accord US-Chine coopération puces dopent mega-cap tech.</td></tr>
+</table>
+<h3>Sectoriels — suivi seul</h3>
+<table class="sect">
+<tr><th>Ticker</th><th>Quant J+1</th><th>News</th><th>Préd. J+1</th><th>Quant J+5</th><th>Préd. J+5</th><th>Quant EOY</th><th>Préd. EOY</th><th>Justification du score news</th></tr>
+<tr><td>EXA1</td><td class="pos">+0,22%</td><td>+1</td><td class="pos">+0,26%</td><td class="pos">+0,16%</td><td class="pos">+0,26%</td><td class="neg">-0,06%</td><td class="pos">+0,24%</td><td class="just">Secteur bancaire zone euro +1,66% sur anticipation BCE et hausse taux (+25pb à 2,75%), mais PMI composite faible à 51,3 et crédits futurs en berne limitent clan.</td></tr>
+<tr><td>STEC</td><td class="neg">-0,29%</td><td>+3</td><td class="neg">-0,17%</td><td class="neg">-0,54%</td><td class="neg">-0,24%</td><td class="neg">-0,17%</td><td class="pos">+0,73%</td><td class="just">Technologie Europe +3,28% sur rebond puces global et AI deals majeurs (Apple-Micron, accord US-Chine), accords structurants pour semiconducteurs/IA catalyseur significatif intraday.</td></tr>
+<tr><td>DEFS</td><td class="pos">+0,19%</td><td>+1</td><td class="pos">+0,23%</td><td class="pos">+1,17%</td><td class="pos">+1,27%</td><td class="pos">+1,60%</td><td class="pos">+1,90%</td><td class="just">Secteur défense Europe observé : tensions Moyen-Orient (attaques tankers) soutiennent pétrole +1,6-3%, mais rebond tech limite les mouvements défensifs aujourd'hui.</td></tr>
+<tr><td>SMH</td><td class="neg">-1,00%</td><td>+3</td><td class="neg">-0,88%</td><td class="neg">-1,65%</td><td class="neg">-1,35%</td><td class="neg">-0,53%</td><td class="pos">+0,37%</td><td class="just">Semiconductor Index mondial +5-6% 16/12 ; Apple $8,5Mds Micron, Wolfspeed +35%, accord US-Chine puces, Nvidia +10% ; catalyseur significatif pour VanEck Semiconductors.</td></tr>
+<tr><td>GOAI</td><td class="neg">-0,44%</td><td>+3</td><td class="neg">-0,32%</td><td class="neg">-0,44%</td><td class="neg">-0,14%</td><td class="pos">+0,28%</td><td class="pos">+1,18%</td><td class="just">IA/Robotique monde dopée par Apple-Micron deal $8,5Mds (HBM/mémoire AI), accords US-Chine coopération puces, Nvidia +10% leadership IA ; optimisme AI deal majeur.</td></tr>
+</table>
+<h2>4. Modifications du modèle appliquées à cette exécution</h2>
+<p><span class="badge ok">AUCUNE_MODIFICATION</span></p>
+<div class="calib">Auto-calibration : aucune modification. Sur 5206 observations walk-forward (12 tickers), les poids courants restent optimaux dans le pas autorisé de ±5 %. Hit ratio backtest J+1 : 52,2 %, J+5 : 52,4 %.</div>
+<table>
+<tr><th>Métrique</th><th>Apprentissage (70 % anciens)</th><th>Validation (30 % récents)</th></tr>
+<tr><td>Hit ratio J+1</td><td>52,6%</td><td>51,4%</td></tr>
+<tr><td>Hit ratio J+5</td><td>53,6%</td><td>49,7%</td></tr>
+<tr><td>Observations J+1</td><td>3641</td><td>1565</td></tr>
+</table>
+<p class="small">Hit ratio des prédictions <em>réellement publiées</em> sur les 120 dernières observations : <strong>46,7 %</strong>. Cet indicateur pilote le mécanisme de rollback.</p>
+<p class="small">Garde-fous actifs : seuil de 20 séances évaluées par ticker · pas maximal de 5 % par exécution · borne dure de ±30 % autour des poids v1 · validation walk-forward obligatoire · rollback si le hit ratio live perd plus de 5 pt sur 10 séances.</p>
+<h2>5. Résumé de l'actualité du jour</h2>
+<p><strong>Marché mondial : rebond tech sur accords IA & semiconducteurs</strong><br/>Wall Street et l'Asie rebondissent fortement jeudi 17 décembre, le Nasdaq s'envolant de plus de 3% porté par des nouvelles majeures dans le secteur tech. L'accord Apple-Micron de $8,5 milliards pour la fabrication de puces mémoire aux États-Unis, couplé à un accord annoncé entre Washington et Pékin de « coopération » sur les chips (suite aux discussions Trump-Xi), ainsi que le deal Wolfspeed-Micron catalysent une vague d'achat. Nvidia bondit de 10%, le Semiconductor Index gagne 5-6%, et le Nikkei (+2,65%), Taiex (+3,8%), ainsi que le Kospi sud-coréen (+1,8%) suivent.</p><p><strong>Banques centrales : triple hausse coordonnée en 48h</strong><br/>La BCE relève ses trois taux directeurs de 25 pb le 17 décembre (taux de dépôt à 2,75%), sa troisième hausse de l'année dans un contexte d'inflation persistante en zone euro à 3,7% (bien au-dessus du 2% cible). La décision était quasi unanimement attendue. La Banque d'Angleterre surprend en <strong>maintenant ses taux inchangés à 4,00%</strong> (vote 5-4), déçevant les marchés qui en anticipaient une hausse, bien qu'une hausse en février reste probable. La BoJ devrait relever son taux à 1,50% vendredi (plus haut depuis 31 ans).</p><p><strong>Économie réelle : signes mitigés d'essoufflement</strong><br/>Les PMI composites en zone euro ralentissent nettement à 51,3 (Allemagne 53,1, plus bas en 4 mois), signalant une croissance fragile malgré la résilience. Le bilan d'inflation US reste stable (CPI novembre 3,7%, core 2,9%), et les ventes au détail US affichent une stabilité plate. Les rendements des Treasuries remontent (10Y proche 4,9%), reflétant les pressions de taux persistantes. Le pétrole rebondit (+1,6-3% Brent/WTI) sur craintes de supply liées aux attaques de tankers au Moyen-Orient.</p><p><strong>Secteurs : tech en tête, finances et énergie suivent</strong><br/>Technologie Europe (+3,28%), secteur bancaire EZ (+1,66%) et énergies (+1,4%) tirent les Bourses européennes et mondiales. Les petites caps (Russell 2000) restent en retrait, l'appétit restant concentré sur les mega-cap tech et les bénéficiaires directs des deals IA/chips.</p><footer>Rapport généré par make_report.py · modèle v2.1 · composante quant strictement déterministe et reproductible (mêmes cours ⇒ mêmes valeurs) ; seule l'attribution du score news comporte une part de jugement, bornée. Ce document est un outil de suivi personnel et ne constitue pas un conseil en investissement.</footer>
+</body>
+</html>
