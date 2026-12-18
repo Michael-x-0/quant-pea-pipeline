@@ -1,0 +1,50 @@
+{
+ "WPEA": {
+  "score": 1,
+  "justif": "Indices monde mixtes après décisions bancaires centrales (BCE +25bp, BoJ +1,50%, BoE maintien) et rebond tech en fin de séance; BoJ franchit 1,50% avec Nikkei +1,2%."
+ },
+ "PE500": {
+  "score": 2,
+  "justif": "S&P 500 +3,19% jeudi porté par Nvidia +11,75% suite audition Lutnick au Sénat; futures en recul ce matin (-0,28%) mais valorisation de prise de bénéfice après plus forte hausse bi-quotidienne depuis avril 2025."
+ },
+ "PCEU": {
+  "score": 1,
+  "justif": "Indices européens +0,99-1,21% (CAC 40, DAX, STOXX 600) malgré craintes rationnement BCE; inflation 2027 révisée à 3,1% (+0,6pp); tensions géopolitiques mer Rouge (deux tankers coulés)."
+ },
+ "PAEEM": {
+  "score": 0,
+  "justif": "Marché émergent stable; Nikkei +1,2% soutient composition via Topix +0,74%, mais Fed dot plot anticipe deux hausses 2027 à 4,6%, pénalisant valorisations EM à taux réels."
+ },
+ "PTPXE": {
+  "score": 2,
+  "justif": "BoJ relève taux à 1,50% (plus haut 31 ans), Nikkei +1,2% à 60 482 pts, Topix +0,74%; yen faible (USD/JPY ~162) stimule exportateurs technologiques."
+ },
+ "RS2K": {
+  "score": 1,
+  "justif": "Russell 2000 +2,34% jeudi en tandem large marché US; futures légèrement baissières ce vendredi (-0,1%) dans climat post-taux attisant valorisation."
+ },
+ "PUST": {
+  "score": 2,
+  "justif": "Nasdaq +4,39% jeudi porté IA/semi (Nvidia +11,75%, PHLX Semiconductor +8,65%); futures Nasdaq -0,66% vendredi signalent prise de bénéfice post-choc Lutnick."
+ },
+ "EXA1": {
+  "score": 1,
+  "justif": "Banques zone euro affectées par BCE +25bp et perspectives taux 2027; spread périphérique se resserre mais écart demeure tendu avant fermeture annuelle."
+ },
+ "STEC": {
+  "score": 2,
+  "justif": "Tech Europe +1,2-1,4% jeudi (DAX, chipmakers Infineon/Aixtron rebond); STOXX Europe 600 +1,22% mais écrasement semi-conducteurs par Micron jeudi atténue euphorie IA."
+ },
+ "DEFS": {
+  "score": 1,
+  "justif": "Géopolitique mer Rouge (mines, tankers) soutient défense; aucun catalyseur sectoriel majeur défense jeudi en Europe; allocation stable dans portefeuille tendu."
+ },
+ "SMH": {
+  "score": 2,
+  "justif": "VanEck Semicond soulagée Nvidia +11,75% et PHLX +8,65% jeudi; mais Micron recule après earnings, créant divergence intra-secteur et incertitude valuations packaging/AI."
+ },
+ "GOAI": {
+  "score": 3,
+  "justif": "IA/robotique monde bénéficient audition Lutnick commerce US pro-Nvidia (+11,75% jeudi), appétit capital AI persiste malgré doutes productivité buildout long terme."
+ }
+}
