@@ -1,0 +1,50 @@
+{
+ "WPEA": {
+  "score": 1,
+  "justif": "Rebond modéré du MSCI World, quatrième jour haussier, Noël réduit les volumes : climat risque-on léger."
+ },
+ "PE500": {
+  "score": 1,
+  "justif": "S&P 500 +0,8% jour 4, tech rebondit sur attentes IA meilleures, Fed à 4,25% anticipée : biais léger hausse."
+ },
+ "PCEU": {
+  "score": 1,
+  "justif": "Europe Stoxx 600 +0,5-1%, rotation banques + défense soutient, mais tensions Moyen-Orient et taux BCE 2,75% limitent élan."
+ },
+ "PAEEM": {
+  "score": 0,
+  "justif": "Marchés émergents mix : Asie tech rebondit mais yen faible et tensions géopolitiques Iran contrent gains structurels."
+ },
+ "PTPXE": {
+  "score": 0,
+  "justif": "BoJ +1,5% anticipé et intégré, yen cède gains post-annonce (USD/JPY 161,5), Nikkei stable : pas de catalyseur net."
+ },
+ "RS2K": {
+  "score": -2,
+  "justif": "Russell 2000 -0,4% jour 4 après 4 séances baisse, taux hauts pénalisent small cap (ratio levier 1,5x vs 8,9x large cap)."
+ },
+ "PUST": {
+  "score": 1,
+  "justif": "Nasdaq-100 +1%, rebond semiconducteurs (TSMC, Broadcom), IA recovery mood malgré doutes, mais Fed tightening reste poids."
+ },
+ "EXA1": {
+  "score": 2,
+  "justif": "Banques zone euro bénéficient rotation risque post-BCE (taux 2,75%), guidance BCE pour poursuite 2027 biais positif, volumes réduits."
+ },
+ "STEC": {
+  "score": 1,
+  "justif": "Tech Europe +1,5% jour haut, semiconducteurs leaders (Technoprobe +3%, STM +2,5%), IA bottom-up favorise, mais valorisation reste tendue."
+ },
+ "DEFS": {
+  "score": 2,
+  "justif": "Défense Europe soutenue par escalade Iran (8 tankers frappés 16-17 déc, Hormuz tension), budget US défense + Noël position court couvert."
+ },
+ "SMH": {
+  "score": 1,
+  "justif": "Semiconducteurs mondiaux rebond 4j, IA supply chain narrative reprend (EUV, équipementiers), mais doutes monétisation IA persistent."
+ },
+ "GOAI": {
+  "score": 0,
+  "justif": "IA/Robotics : rebond court terme sur sentiment, mais fondamentaux d'investissement IA en question (capex durabilité), risques symétriques."
+ }
+}
