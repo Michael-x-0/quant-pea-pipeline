@@ -1,0 +1,50 @@
+{
+ "WPEA": {
+  "score": 0,
+  "justif": "Marché mondial mixte : Europe en hausse légère (+0,55% CAC), US en baisse (-0,8% S&P 500) due aux restrictions d'exportation de puces vers la Chine, catalyseurs opposés qui s'équilibrent."
+ },
+ "PE500": {
+  "score": -2,
+  "justif": "S&P 500 pénalisé par restriction américaine sur exportations de semi-conducteurs vers la Chine ; indice en baisse de 0,8% en fin de séance, pression durable sur technologie."
+ },
+ "PCEU": {
+  "score": 1,
+  "justif": "Europe résiste grâce aux valeurs bancaires (+0,78%) et défense (+0,32%) ; CAC 40 +0,55%, indices européens moins exposés aux restrictions chinoises que Wall Street."
+ },
+ "PAEEM": {
+  "score": -1,
+  "justif": "Marchés émergents affectés par resserrement monétaire mondial : Fed +25 pb (4,00-4,25%), BCE +25 pb effective 23/12, BoJ +25 pb à 1,5% ; dollar en hausse continue."
+ },
+ "PTPXE": {
+  "score": 1,
+  "justif": "Nikkei +1,58% lundi 21/12 et TOPIX +1,7% sur stabilité macroéconomique japonaise et décision BoJ à 1,5% ; sentiment positif avant congés."
+ },
+ "RS2K": {
+  "score": -1,
+  "justif": "Russell 2000 pénalisé par hausse Fed (taux 4,00-4,25%) et risque accru de resserrement monétaire prolongé nuisant aux petites capitalisations."
+ },
+ "PUST": {
+  "score": -3,
+  "justif": "Nasdaq-100 chute de 2% ; Congress vote restrictions d'exportation de puces IA vers Chine ; indice semi-conducteurs dévisse de 5,36%, plus forte baisse depuis 4 décembre."
+ },
+ "EXA1": {
+  "score": 1,
+  "justif": "Banques européennes soutenues : +0,78% secteur ; BCE relève taux à 2,75% mais liquidités résilientes (€1.990 mds) ; UniCredit, Société Générale en hausse."
+ },
+ "STEC": {
+  "score": -3,
+  "justif": "Technologie Europe affectée par crise semi-conducteurs mondiale ; restrictions chinoises pèsent ; STMicroelectronics -3,79%, Soitec -8,43% sur secteur des puces."
+ },
+ "DEFS": {
+  "score": 1,
+  "justif": "Secteur défense +0,32% en Europe ; Renk Group +1,93% ; contexte géopolitique tendu (Japon réarmement $411 Mds sur 5 ans, tensions Moyen-Orient) soutient le secteur."
+ },
+ "SMH": {
+  "score": -4,
+  "justif": "Semiconducteurs mondiaux en crise majeure : indice SOX -5,36%, vote Congress restreint exports IA vers Chine, impact structurel sur capacités mondiales."
+ },
+ "GOAI": {
+  "score": -2,
+  "justif": "IA/Robotique affectée par restrictions d'accès aux puces avancées destinées à l'IA ; technologie-mère pénalisée ; sentiment dégradé malgré rebond partiel mercredi."
+ }
+}
