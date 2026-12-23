@@ -1,0 +1,50 @@
+{
+ "WPEA": {
+  "score": 1,
+  "justif": "Pétrole en baisse de 2-3%, appétit pour le risque à l'approche de Noël, volumes limités (conditions décembre classiques)."
+ },
+ "PE500": {
+  "score": -1,
+  "justif": "PCE novembre à 3,8% a/a (+0,2% m/m) au-dessus des prévisions 3,7%, perspective de hausses Fed maintenues, mais léger rebond de Wall Street en clôture."
+ },
+ "PCEU": {
+  "score": 1,
+  "justif": "CAC +1,07%, DAX +1,41%, pétrole en recul de -3%, marché défensif non-tech, BCE taux +25 pb à 2,75% appliqué ce 23 décembre."
+ },
+ "PAEEM": {
+  "score": -2,
+  "justif": "Taïwan -3,61% sur tensions export semi-conducteurs et restrictions IA de Congress US, marché asiatique divergent, risques sur chaîne d'approvisionnement."
+ },
+ "PTPXE": {
+  "score": -1,
+  "justif": "Nikkei -1,34%, yen faible à 161,65 vs USD, tensions US-Chine sur technologie, contexte macro défavorable à l'Asie."
+ },
+ "RS2K": {
+  "score": 0,
+  "justif": "Pas de catalyseur spécifique sur les mid-caps : volumes réduits avant Noël, marché équilibré US non-tech vs vents technologiques."
+ },
+ "PUST": {
+  "score": -2,
+  "justif": "Nasdaq -1,1%, restrictions export de puces IA vers Chine approuvées par Congress, NVIDIA -5%, S&P 500 -0,42% mardi, correction tech prolongée."
+ },
+ "EXA1": {
+  "score": 0,
+  "justif": "Banques zone euro : exposition à taux en hausse (BCE +25 pb le 23/12), inflation stable 3,8% US, volumes de trading réduits avant fermetures."
+ },
+ "STEC": {
+  "score": -2,
+  "justif": "Technologie Europe affectée par chute semi-conducteurs US (-4,9% SOX index) et restrictions export AI, Jefferies pessimiste Q4 2026 ventes."
+ },
+ "DEFS": {
+  "score": 1,
+  "justif": "Réarmement européen soutient défense, tensions géopolitiques maintenues, secteur porté par accalmie pétrole et appétit risque avant fin d'année."
+ },
+ "SMH": {
+  "score": -3,
+  "justif": "Export Modernization Act US restreint puces IA vers Chine, Taiwan -3,61%, S&P Global abaisse NVIDIA AA à AA-, chaîne semi-conducteurs planétaire impactée."
+ },
+ "GOAI": {
+  "score": -2,
+  "justif": "IA/robotique monde dégradé : restrictions export US de chips, Nasdaq en baisse, correction technologique, perspectives 2027 d'accalmie avant décisions Fed."
+ }
+}
