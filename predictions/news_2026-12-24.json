@@ -1,0 +1,50 @@
+{
+ "WPEA": {
+  "score": 1,
+  "justif": "Indices mondiaux en hausse : CAC 40 +0,32%, S&P 500 +0,71%, trêve commerciale US-Chine prolongée de 6 mois crée un biais léger positif."
+ },
+ "PE500": {
+  "score": 2,
+  "justif": "S&P 500 +0,71%, Nasdaq 100 +0,5% ; semis en hausse malgré le veto prévu sur restrictions export IA, catalyseur notable sur programme court terme."
+ },
+ "PCEU": {
+  "score": 1,
+  "justif": "CAC 40 +0,32%, Euro Stoxx 50 +1,11%, banques zone euro +1,2% (EXA1 exposure), bias léger haussier sur rallye de Noël."
+ },
+ "PAEEM": {
+  "score": 1,
+  "justif": "Trêve commerciale US-Chine prolongée de 6 mois bénéfique aux marchés émergents ; SK Hynix invoque 10 Mds$ en IA/semis soutient sentiment."
+ },
+ "PTPXE": {
+  "score": 0,
+  "justif": "TOPIX -0,14% ; gains des semis et ralentissement production services compensés par la faiblesse persistante du TOPIX dans le rallye mondial."
+ },
+ "RS2K": {
+  "score": 1,
+  "justif": "Marché US en hausse générale, Russell 2000 bénéficiaire du courant haussier US en fin d'année, léger bias positif sur flux."
+ },
+ "PUST": {
+  "score": 2,
+  "justif": "Nasdaq 100 +0,5%, semis leaders soutiennent l'indice tech US ; Trump veto sur restrictions d'export création catalyseur favorable notable pour secteur."
+ },
+ "EXA1": {
+  "score": 1,
+  "justif": "Banques euro +1,2% le 23 décembre, ralentissement modéré en séance du 24 ; flux dépositaire soutient le secteur sans surprise majeure."
+ },
+ "STEC": {
+  "score": 2,
+  "justif": "Gains semis globaux soutiennent technologie Europe ; Trump veto sur bill restrictions export IA alimente catalyseur favorable notable au secteur tech."
+ },
+ "DEFS": {
+  "score": 1,
+  "justif": "Défense Europe +0,67% le 23/12, Safran +1,14% ; secteur bien orienté dans rallye de Noël avec croissance structurelle confirmée."
+ },
+ "SMH": {
+  "score": 2,
+  "justif": "Semis mondiaux en hausse, Trump signale veto sur restrictions export IA vers Chine crée contexte favorable ; SK Hynix 10 Mds$ en investissement semis."
+ },
+ "GOAI": {
+  "score": 2,
+  "justif": "Gains IA/semis globaux : SK Hynix 10 Mds$ investissement, Trump veto restrictions export, Nvidia/agents IA perf modérée soutiennent catalyseur favorable."
+ }
+}
