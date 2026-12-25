@@ -1,50 +1,50 @@
 {
  "WPEA": {
   "score": 1,
-  "justif": "Indices mondiaux en hausse : CAC 40 +0,32%, S&P 500 +0,71%, trêve commerciale US-Chine prolongée de 6 mois crée un biais léger positif."
+  "justif": "Trêve commerciale US-Chine prolongée de 6 mois, indices mondiaux en hausse légère (Stoxx 600 +0,23%), volumes très réduits avant Noël."
  },
  "PE500": {
-  "score": 2,
-  "justif": "S&P 500 +0,71%, Nasdaq 100 +0,5% ; semis en hausse malgré le veto prévu sur restrictions export IA, catalyseur notable sur programme court terme."
+  "score": 1,
+  "justif": "S&P 500 +0,71% jeudi, prolongation trêve commerciale soutient sentiment, volumes écourtés de réveillon, contrats futures haussiers."
  },
  "PCEU": {
   "score": 1,
-  "justif": "CAC 40 +0,32%, Euro Stoxx 50 +1,11%, banques zone euro +1,2% (EXA1 exposure), bias léger haussier sur rallye de Noël."
+  "justif": "CAC 40 +0,32% sixième séance haussière consécutive, trêve commerciale US-Chine bénéfique, séance de demi-journée, Stoxx 600 +0,23%."
  },
  "PAEEM": {
   "score": 1,
-  "justif": "Trêve commerciale US-Chine prolongée de 6 mois bénéfique aux marchés émergents ; SK Hynix invoque 10 Mds$ en IA/semis soutient sentiment."
+  "justif": "Marchés asiatiques largement positifs jeudi, Nikkei +0,7% et Topix +0,66%, technologies US performance soutient Asie, trêve commerciale favorable."
  },
  "PTPXE": {
-  "score": 0,
-  "justif": "TOPIX -0,14% ; gains des semis et ralentissement production services compensés par la faiblesse persistante du TOPIX dans le rallye mondial."
+  "score": 1,
+  "justif": "Topix +0,66% jeudi, baisse prix pétrole bénéfique, Nikkei +0,7%, dynamique positive des valeurs technologiques américaines."
  },
  "RS2K": {
-  "score": 1,
-  "justif": "Marché US en hausse générale, Russell 2000 bénéficiaire du courant haussier US en fin d'année, léger bias positif sur flux."
+  "score": 0,
+  "justif": "Pas de catalyseur spécifique Russell 2000, marché US homogène sur theme trêve commerciale, volumes faibles réveillon, Dow +0,86%."
  },
  "PUST": {
-  "score": 2,
-  "justif": "Nasdaq 100 +0,5%, semis leaders soutiennent l'indice tech US ; Trump veto sur restrictions d'export création catalyseur favorable notable pour secteur."
+  "score": 1,
+  "justif": "Nasdaq +0,63% jeudi, rallye AI semiconductors (Nvidia +3,4% mercredi, +4,8% jeudi), Anthropic hausse 1,3% mercredi, reprendre tech."
  },
  "EXA1": {
-  "score": 1,
-  "justif": "Banques euro +1,2% le 23 décembre, ralentissement modéré en séance du 24 ; flux dépositaire soutient le secteur sans surprise majeure."
+  "score": 0,
+  "justif": "Hausse taux BCE 17 décembre à 2,75% déjà intégrée, banques zone euro sous surveillance géopolitique, volumes faibles réveillon."
  },
  "STEC": {
-  "score": 2,
-  "justif": "Gains semis globaux soutiennent technologie Europe ; Trump veto sur bill restrictions export IA alimente catalyseur favorable notable au secteur tech."
+  "score": 1,
+  "justif": "Rebond technologie européenne 17 décembre, reprendre tech sectors, Stoxx Europe 600 Tech sensible aux mouvements NASDAQ et Nvidia."
  },
  "DEFS": {
   "score": 1,
-  "justif": "Défense Europe +0,67% le 23/12, Safran +1,14% ; secteur bien orienté dans rallye de Noël avec croissance structurelle confirmée."
+  "justif": "Financements défense +26% 2026 (rapport avril), BNP Paribas +6,5Md€ défense, rallye géopolitique soutient secteur."
  },
  "SMH": {
   "score": 2,
-  "justif": "Semis mondiaux en hausse, Trump signale veto sur restrictions export IA vers Chine crée contexte favorable ; SK Hynix 10 Mds$ en investissement semis."
+  "justif": "Nvidia +3,4% mercredi et +4,8% jeudi, Anthropic 17Md$ acquisition puces, rallye AI chips reprend après baisse début décembre."
  },
  "GOAI": {
-  "score": 2,
-  "justif": "Gains IA/semis globaux : SK Hynix 10 Mds$ investissement, Trump veto restrictions export, Nvidia/agents IA perf modérée soutiennent catalyseur favorable."
+  "score": 1,
+  "justif": "Anthropic intégration Nasdaq-100 annoncée 11 décembre, IA robotics bénéficie reprendre sentiment tech et investissements AI."
  }
 }

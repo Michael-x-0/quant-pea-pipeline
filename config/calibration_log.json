@@ -1,5 +1,5 @@
 {
- "run_date": "2026-12-24",
+ "run_date": "2026-12-25",
  "version_avant": "v2.1",
  "tickers_eligibles": [
   "WPEA",
@@ -40,8 +40,8 @@
   "gain_min_validation": 0.003
  },
  "live": {
-  "hit_ratio_1d": 0.35,
-  "n_observations": 120
+  "hit_ratio_1d": 0.3333333333333333,
+  "n_observations": 108
  },
  "train": {
   "avant": {
@@ -113,14 +113,14 @@
     }
    }
   },
-  "objectif_avant": 0.42821,
-  "objectif_apres": 0.42821
+  "objectif_avant": 0.42826,
+  "objectif_apres": 0.42826
  },
  "test": {
   "avant": {
-   "hit_1d": 0.5069,
+   "hit_1d": 0.5076,
    "hit_5d": 0.5078,
-   "mae_1d": 0.010174915501729553,
+   "mae_1d": 0.010191854771534241,
    "n_obs_1d": 1588,
    "n_obs_5d": 1540,
    "par_ticker": {
@@ -176,7 +176,7 @@
     },
     "SMH": {
      "n": 135,
-     "hit_1d": 0.4741,
+     "hit_1d": 0.4815,
      "hit_5d": 0.4885
     },
     "GOAI": {
@@ -187,9 +187,9 @@
    }
   },
   "apres": {
-   "hit_1d": 0.5069,
+   "hit_1d": 0.5076,
    "hit_5d": 0.5078,
-   "mae_1d": 0.010174915501729553,
+   "mae_1d": 0.010191854771534241,
    "n_obs_1d": 1588,
    "n_obs_5d": 1540,
    "par_ticker": {
@@ -245,7 +245,7 @@
     },
     "SMH": {
      "n": 135,
-     "hit_1d": 0.4741,
+     "hit_1d": 0.4815,
      "hit_5d": 0.4885
     },
     "GOAI": {
@@ -255,8 +255,8 @@
     }
    }
   },
-  "objectif_avant": 0.40759,
-  "objectif_apres": 0.40759
+  "objectif_avant": 0.40785,
+  "objectif_apres": 0.40785
  },
  "poids_avant": {
   "W_MOM20": 0.475,
