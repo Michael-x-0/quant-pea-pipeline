@@ -1,0 +1,50 @@
+{
+ "WPEA": {
+  "score": -1,
+  "justif": "Marché mondial mixte : S&P 500 -0,16%, Europe STOXX 600 +0,40%, Asie repliée sur craintes puces IA et tensions géopolitiques Cuba."
+ },
+ "PE500": {
+  "score": -1,
+  "justif": "S&P 500 -0,16%, Nasdaq Composite -0,38% ; tech lourdement pénalisée par inquiétudes contrôle exportations puces IA vers Chine."
+ },
+ "PCEU": {
+  "score": 0,
+  "justif": "STOXX 600 +0,40% mais rotations : banques +1,3%, défense +1%, tech -1,1% ; sentiment orienté sans catalyseur net directionnel."
+ },
+ "PAEEM": {
+  "score": -1,
+  "justif": "Hong Kong -1,24%, Nikkei -0,49%, Taiwan -0,45% ; émergents affaiblis par ventes tech sectorielles liées aux restrictions puces américaines."
+ },
+ "PTPXE": {
+  "score": -1,
+  "justif": "Nikkei 225 -0,49% ; yen USD/JPY +0,41% à 162,60 pénalise les exportateurs; données novembre solides (+3% prod industrielle) mais sentiment tech faible."
+ },
+ "RS2K": {
+  "score": 0,
+  "justif": "Russell 2000 -0,06%, marché US de petites caps stable ; tensions Cuba et contrôles puces tech marginales pour small caps domestiques."
+ },
+ "PUST": {
+  "score": -2,
+  "justif": "Nasdaq Composite -0,38%, Nasdaq 100 futures -0,69% en pré-ouverture ; technologie lourdement vendue sur craintes chinoises et législation IA chips."
+ },
+ "EXA1": {
+  "score": 1,
+  "justif": "Banques zone euro en hausse (+1,3%), Societe Generale +1,8%, Deutsche Bank +1% ; rotation favorable secteur financier malgré contexte géopolitique."
+ },
+ "STEC": {
+  "score": -2,
+  "justif": "Tech Europe -1,1%, ASML/Aixtron/BE Semiconductor -3% ; législation export puces IA vers Chine et risques de demande pour équipementiers."
+ },
+ "DEFS": {
+  "score": 1,
+  "justif": "Défense européenne +1%, Renk Group +2,3%, Safran +1,2% ; tensions Cuba et escalade géopolitique soutiennent secteur défense zone euro."
+ },
+ "SMH": {
+  "score": -2,
+  "justif": "Semi-conducteurs mondiaux repliés ; contrôles exports US IA chips effectifs 1er janvier et déjà impactent Asie ; Corée -2%, Hong Kong -1%, sentiment d'incertitude."
+ },
+ "GOAI": {
+  "score": -2,
+  "justif": "IA/robotique affectée par craintes export puces IA et refonte législative ; tensions géopolitiques Cuba pèsent sur sentiment tech/AI futuriste."
+ }
+}
