@@ -1,0 +1,50 @@
+{
+ "WPEA": {
+  "score": -1,
+  "justif": "Marchés mondiaux en légère baisse : S&P500 -0,3%, Nasdaq -0,6%, CAC40 quasi stable ; nervosité IA et tensions géopolitiques Cuba/Moyen-Orient pèsent modérément."
+ },
+ "PE500": {
+  "score": -1,
+  "justif": "S&P 500 recule de 0,3% à 7393, Nasdaq -0,6% ; tech sous pression et débat Fed sur inflation PCE 3,8% causent prudence court terme."
+ },
+ "PCEU": {
+  "score": 0,
+  "justif": "Europe finit en légère hausse malgré tensions ; CAC40 stable, DAX +0,29%, soulagement Cuba atténue les craintes ; peu de catalyseur net."
+ },
+ "PAEEM": {
+  "score": 1,
+  "justif": "MSCI Asia Pacific +1%, semi-conducteurs asiatiques +2,2% (SK Hynix, MediaTek) ; marchés émergents rebond malgré géopolitique."
+ },
+ "PTPXE": {
+  "score": 1,
+  "justif": "Nikkei +1,4%, Kospi +1,9% ; Asie en mode hausse, yen stable, absence de catalyseur négatif spécifique Japon."
+ },
+ "RS2K": {
+  "score": -1,
+  "justif": "Russell 2000 -0,2% ; small caps US affectés comme le marché large par tensions tech, rendements Treasuries >5%."
+ },
+ "PUST": {
+  "score": -1,
+  "justif": "Nasdaq-100 -0,6% (comparable Nasdaq Composite), débat capex IA de Goldman ($1,2tn 2027 vs $800bn 2026) alimente volatilité."
+ },
+ "EXA1": {
+  "score": 0,
+  "justif": "Banques eurozone : incidents cybersécurité doublés (45 à 90 en 2026) mais peu d'impact immédiat marché ; spread obligataire stable."
+ },
+ "STEC": {
+  "score": 0,
+  "justif": "STOXX Europe 600 Technology +0,28% ; tech européenne bénéficie de fuite risque vs tech US, pas de choc spécifique secteur."
+ },
+ "DEFS": {
+  "score": 1,
+  "justif": "Tensions géopolitiques persistantes (Cuba 28/12, Ukraine, Iran-US, Corée) soutiennent demande défense ; raffales faibles ne changent pas trend."
+ },
+ "SMH": {
+  "score": 1,
+  "justif": "Semi-conducteurs asiatiques +2,2% (SK Hynix, Advantest), cycle IA incomplet soutient ; nervosité tarifaire Chine peu décisive."
+ },
+ "GOAI": {
+  "score": 1,
+  "justif": "IA / robotique : debate capex hyperscalers 2027 et cycle d'investissement incomplet soutient, tensions commerce Chine modérées ce jour."
+ }
+}
