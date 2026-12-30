@@ -1,5 +1,5 @@
 {
- "run_date": "2026-12-29",
+ "run_date": "2026-12-30",
  "version_avant": "v2.1",
  "tickers_eligibles": [
   "WPEA",
@@ -40,61 +40,61 @@
   "gain_min_validation": 0.003
  },
  "live": {
-  "hit_ratio_1d": 0.3333333333333333,
-  "n_observations": 120
+  "hit_ratio_1d": 0.42592592592592593,
+  "n_observations": 108
  },
  "train": {
   "avant": {
-   "hit_1d": 0.5244,
-   "hit_5d": 0.532,
-   "mae_1d": 0.010228524711097647,
-   "n_obs_1d": 3703,
-   "n_obs_5d": 3703,
+   "hit_1d": 0.5253,
+   "hit_5d": 0.5328,
+   "mae_1d": 0.010245349362648188,
+   "n_obs_1d": 3714,
+   "n_obs_5d": 3714,
    "par_ticker": {
     "WPEA": {
-     "n": 324,
-     "hit_1d": 0.5401,
-     "hit_5d": 0.5679
+     "n": 325,
+     "hit_1d": 0.5415,
+     "hit_5d": 0.5692
     },
     "PE500": {
-     "n": 324,
-     "hit_1d": 0.5093,
-     "hit_5d": 0.6049
+     "n": 325,
+     "hit_1d": 0.5108,
+     "hit_5d": 0.6062
     },
     "PCEU": {
-     "n": 324,
-     "hit_1d": 0.5586,
-     "hit_5d": 0.5185
+     "n": 325,
+     "hit_1d": 0.56,
+     "hit_5d": 0.52
     },
     "PAEEM": {
-     "n": 324,
-     "hit_1d": 0.5123,
-     "hit_5d": 0.5741
+     "n": 325,
+     "hit_1d": 0.5138,
+     "hit_5d": 0.5754
     },
     "PTPXE": {
-     "n": 324,
-     "hit_1d": 0.5154,
-     "hit_5d": 0.5154
+     "n": 325,
+     "hit_1d": 0.5169,
+     "hit_5d": 0.5169
     },
     "RS2K": {
-     "n": 324,
-     "hit_1d": 0.5185,
-     "hit_5d": 0.4938
+     "n": 325,
+     "hit_1d": 0.52,
+     "hit_5d": 0.4954
     },
     "PUST": {
-     "n": 324,
-     "hit_1d": 0.534,
-     "hit_5d": 0.534
+     "n": 325,
+     "hit_1d": 0.5354,
+     "hit_5d": 0.5354
     },
     "EXA1": {
-     "n": 324,
-     "hit_1d": 0.5556,
-     "hit_5d": 0.5309
+     "n": 325,
+     "hit_1d": 0.5569,
+     "hit_5d": 0.5323
     },
     "STEC": {
-     "n": 324,
-     "hit_1d": 0.5216,
-     "hit_5d": 0.4352
+     "n": 325,
+     "hit_1d": 0.5231,
+     "hit_5d": 0.4369
     },
     "DEFS": {
      "n": 259,
@@ -102,161 +102,161 @@
      "hit_5d": 0.4672
     },
     "SMH": {
-     "n": 315,
-     "hit_1d": 0.5238,
-     "hit_5d": 0.5905
+     "n": 316,
+     "hit_1d": 0.5222,
+     "hit_5d": 0.5886
     },
     "GOAI": {
-     "n": 213,
-     "hit_1d": 0.5211,
-     "hit_5d": 0.5446
+     "n": 214,
+     "hit_1d": 0.5187,
+     "hit_5d": 0.5421
     }
    }
   },
-  "objectif_avant": 0.42706,
-  "objectif_apres": 0.42706
+  "objectif_avant": 0.42764,
+  "objectif_apres": 0.42764
  },
  "test": {
   "avant": {
-   "hit_1d": 0.5059,
-   "hit_5d": 0.5061,
-   "mae_1d": 0.010092757661426978,
-   "n_obs_1d": 1599,
-   "n_obs_5d": 1551,
+   "hit_1d": 0.505,
+   "hit_5d": 0.5032,
+   "mae_1d": 0.010015430232666647,
+   "n_obs_1d": 1600,
+   "n_obs_5d": 1552,
    "par_ticker": {
     "WPEA": {
      "n": 140,
-     "hit_1d": 0.5357,
-     "hit_5d": 0.5809
+     "hit_1d": 0.5286,
+     "hit_5d": 0.5588
     },
     "PE500": {
      "n": 140,
      "hit_1d": 0.5571,
-     "hit_5d": 0.5
+     "hit_5d": 0.4926
     },
     "PCEU": {
      "n": 140,
-     "hit_1d": 0.5,
+     "hit_1d": 0.4857,
      "hit_5d": 0.5221
     },
     "PAEEM": {
      "n": 140,
      "hit_1d": 0.4929,
-     "hit_5d": 0.5
+     "hit_5d": 0.4853
     },
     "PTPXE": {
      "n": 140,
      "hit_1d": 0.4714,
-     "hit_5d": 0.5294
+     "hit_5d": 0.5147
     },
     "RS2K": {
      "n": 140,
      "hit_1d": 0.4857,
-     "hit_5d": 0.5441
+     "hit_5d": 0.5515
     },
     "PUST": {
      "n": 140,
-     "hit_1d": 0.5071,
+     "hit_1d": 0.5143,
      "hit_5d": 0.5515
     },
     "EXA1": {
      "n": 140,
-     "hit_1d": 0.5786,
-     "hit_5d": 0.5074
+     "hit_1d": 0.5714,
+     "hit_5d": 0.5
     },
     "STEC": {
      "n": 140,
-     "hit_1d": 0.4929,
-     "hit_5d": 0.3971
+     "hit_1d": 0.4857,
+     "hit_5d": 0.4044
     },
     "DEFS": {
-     "n": 111,
-     "hit_1d": 0.4685,
-     "hit_5d": 0.3832
+     "n": 112,
+     "hit_1d": 0.4732,
+     "hit_5d": 0.3889
     },
     "SMH": {
      "n": 136,
-     "hit_1d": 0.4706,
-     "hit_5d": 0.5
+     "hit_1d": 0.4779,
+     "hit_5d": 0.5152
     },
     "GOAI": {
      "n": 92,
-     "hit_1d": 0.5,
+     "hit_1d": 0.5109,
      "hit_5d": 0.5455
     }
    }
   },
   "apres": {
-   "hit_1d": 0.5059,
-   "hit_5d": 0.5061,
-   "mae_1d": 0.010092757661426978,
-   "n_obs_1d": 1599,
-   "n_obs_5d": 1551,
+   "hit_1d": 0.505,
+   "hit_5d": 0.5032,
+   "mae_1d": 0.010015430232666647,
+   "n_obs_1d": 1600,
+   "n_obs_5d": 1552,
    "par_ticker": {
     "WPEA": {
      "n": 140,
-     "hit_1d": 0.5357,
-     "hit_5d": 0.5809
+     "hit_1d": 0.5286,
+     "hit_5d": 0.5588
     },
     "PE500": {
      "n": 140,
      "hit_1d": 0.5571,
-     "hit_5d": 0.5
+     "hit_5d": 0.4926
     },
     "PCEU": {
      "n": 140,
-     "hit_1d": 0.5,
+     "hit_1d": 0.4857,
      "hit_5d": 0.5221
     },
     "PAEEM": {
      "n": 140,
      "hit_1d": 0.4929,
-     "hit_5d": 0.5
+     "hit_5d": 0.4853
     },
     "PTPXE": {
      "n": 140,
      "hit_1d": 0.4714,
-     "hit_5d": 0.5294
+     "hit_5d": 0.5147
     },
     "RS2K": {
      "n": 140,
      "hit_1d": 0.4857,
-     "hit_5d": 0.5441
+     "hit_5d": 0.5515
     },
     "PUST": {
      "n": 140,
-     "hit_1d": 0.5071,
+     "hit_1d": 0.5143,
      "hit_5d": 0.5515
     },
     "EXA1": {
      "n": 140,
-     "hit_1d": 0.5786,
-     "hit_5d": 0.5074
+     "hit_1d": 0.5714,
+     "hit_5d": 0.5
     },
     "STEC": {
      "n": 140,
-     "hit_1d": 0.4929,
-     "hit_5d": 0.3971
+     "hit_1d": 0.4857,
+     "hit_5d": 0.4044
     },
     "DEFS": {
-     "n": 111,
-     "hit_1d": 0.4685,
-     "hit_5d": 0.3832
+     "n": 112,
+     "hit_1d": 0.4732,
+     "hit_5d": 0.3889
     },
     "SMH": {
      "n": 136,
-     "hit_1d": 0.4706,
-     "hit_5d": 0.5
+     "hit_1d": 0.4779,
+     "hit_5d": 0.5152
     },
     "GOAI": {
      "n": 92,
-     "hit_1d": 0.5,
+     "hit_1d": 0.5109,
      "hit_5d": 0.5455
     }
    }
   },
-  "objectif_avant": 0.40695,
-  "objectif_apres": 0.40695
+  "objectif_avant": 0.40587,
+  "objectif_apres": 0.40587
  },
  "poids_avant": {
   "W_MOM20": 0.475,
@@ -285,5 +285,5 @@
  "deltas": {},
  "decision": "AUCUNE_MODIFICATION",
  "motif": "Les poids courants sont déjà optimaux dans le pas autorisé de ±5 %.",
- "resume_rapport": "Auto-calibration : aucune modification. Sur 5302 observations walk-forward (12 tickers), les poids courants restent optimaux dans le pas autorisé de ±5 %. Hit ratio backtest J+1 : 51,9 %, J+5 : 52,4 %."
+ "resume_rapport": "Auto-calibration : aucune modification. Sur 5314 observations walk-forward (12 tickers), les poids courants restent optimaux dans le pas autorisé de ±5 %. Hit ratio backtest J+1 : 51,9 %, J+5 : 52,4 %."
 }
