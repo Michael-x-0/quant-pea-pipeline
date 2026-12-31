@@ -1,0 +1,50 @@
+{
+ "WPEA": {
+  "score": -1,
+  "justif": "Marché mondial fragilisé, bilan 2026 en ligne avec prédictions quantitatives (-0,203 vs -0,619 réalisé), volatilité accrue en fin d'année."
+ },
+ "PE500": {
+  "score": -2,
+  "justif": "S&P 500 close -0,90% sur craintes taux 2027, Fed minutes hawkish, rendement 10Y à 5,19%, technologies pénalisées; bilan annuel +6,1% sous-performant."
+ },
+ "PCEU": {
+  "score": -1,
+  "justif": "Europe se contracte en fin 2026, tensions géopolitiques sans rupture majeure, ECB +25pb stabilise mais perspective 2027 incertaine."
+ },
+ "PAEEM": {
+  "score": 1,
+  "justif": "MSCI EM +4,91% YTD malgré décembre -2,6%, surperformance vs prédiction quantitative; Samsung/TSMC investissements Texas soutiennent optimisme secteur."
+ },
+ "PTPXE": {
+  "score": -1,
+  "justif": "TOPIX +1,73% sur semaine mais exposé yen faible face aux tensions Iran et remontée rendements US; fermeture année dans incertitude géopolitique."
+ },
+ "RS2K": {
+  "score": -2,
+  "justif": "Russell 2000 pénalisé par hausse taux Fed et craintes récession 2027, orientation petit cap volatile; bilan 2026 +6,6% masque volatilité T4."
+ },
+ "PUST": {
+  "score": -3,
+  "justif": "Nasdaq -0,96% fin année, secteur techno baissier sur doutes IA, Fed signale +2 hausses probables 2027 portant taux à 4,50-4,75%; bilan annuel +5,3% décevant."
+ },
+ "EXA1": {
+  "score": -2,
+  "justif": "Banques zone euro fragilisées par hausse ECB à 2,75%, spread toujours élevé, croissance Eurozone modérée 1,1% 2026; perspectives 2027 cautionneuses."
+ },
+ "STEC": {
+  "score": -2,
+  "justif": "Technologie Europe sous-performe, secteur pénalisé par craintes AI et taux hauts, SAM/TSMC capex majeurs soutiennent mais hésitations fin année."
+ },
+ "DEFS": {
+  "score": 2,
+  "justif": "Incident finlandais (missile russe) ravive tensions géopolitiques, budgets défense EU +100% depuis Ukraine, 1,79 Mds€ décaissés défense; momentum structurel maintenu."
+ },
+ "SMH": {
+  "score": 1,
+  "justif": "Semiconductors volatiles mais investissements TSMC/Samsung justifient optimisme structurel; pénalité court-terme taux mais soutien long terme capex génie élevé."
+ },
+ "GOAI": {
+  "score": 0,
+  "justif": "Robotique/IA marché 28,25 Mds$ 2026 mais hésitations fin année sur doutes sustainability AI; fondamentaux 2027 solides mais pas de catalyseur immédiat identifiable."
+ }
+}
