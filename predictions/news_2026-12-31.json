@@ -1,50 +1,50 @@
 {
  "WPEA": {
-  "score": -1,
-  "justif": "Marché mondial fragilisé, bilan 2026 en ligne avec prédictions quantitatives (-0,203 vs -0,619 réalisé), volatilité accrue en fin d'année."
+  "score": -2,
+  "justif": "Indice monde en baisse pour la 4e séance consécutive : S&P 500 -0,90%, Nasdaq -0,96%, tension géopolitique Iran et rendements obligataires à 5,2%."
  },
  "PE500": {
   "score": -2,
-  "justif": "S&P 500 close -0,90% sur craintes taux 2027, Fed minutes hawkish, rendement 10Y à 5,19%, technologies pénalisées; bilan annuel +6,1% sous-performant."
+  "justif": "S&P 500 clôture 2026 à -0,90% ; inquiétudes hausse des taux 2027 suite minutes Fed, minutes janvier affichant stagnation de l'inflation."
  },
  "PCEU": {
   "score": -1,
-  "justif": "Europe se contracte en fin 2026, tensions géopolitiques sans rupture majeure, ECB +25pb stabilise mais perspective 2027 incertaine."
+  "justif": "STOXX 600 +0,16% à 663,04 ; performance annuelle +11,2% malgré devise euro faible (-9,6%), secteurs auto et défense soutiennent."
  },
  "PAEEM": {
-  "score": 1,
-  "justif": "MSCI EM +4,91% YTD malgré décembre -2,6%, surperformance vs prédiction quantitative; Samsung/TSMC investissements Texas soutiennent optimisme secteur."
+  "score": 0,
+  "justif": "Marchés émergents mixtes : Kospi -1,16% (semi-conducteurs sous tension), Hong Kong +1,01%, MSCI EM Asia +52,7% annuel malgré fin décembre volatile."
  },
  "PTPXE": {
-  "score": -1,
-  "justif": "TOPIX +1,73% sur semaine mais exposé yen faible face aux tensions Iran et remontée rendements US; fermeture année dans incertitude géopolitique."
+  "score": 1,
+  "justif": "Nikkei +21,3% annuel clôture 2026 à 61060 ; TOPIX +0,63% jeudi, marché japonais rebondit après choc final année, yen bénéficie."
  },
  "RS2K": {
   "score": -2,
-  "justif": "Russell 2000 pénalisé par hausse taux Fed et craintes récession 2027, orientation petit cap volatile; bilan 2026 +6,6% masque volatilité T4."
+  "justif": "Russell 2000 -0,90% jeudi ; petit cap américaine soufre tensions géopolitiques Iran-États-Unis et anticipation hausse taux 2027."
  },
  "PUST": {
-  "score": -3,
-  "justif": "Nasdaq -0,96% fin année, secteur techno baissier sur doutes IA, Fed signale +2 hausses probables 2027 portant taux à 4,50-4,75%; bilan annuel +5,3% décevant."
+  "score": -2,
+  "justif": "Nasdaq-100 -0,96% jeudi ; secteur tech décline globalement (-1,5% semi-conducteurs, IA -3,4%) sur crises taux et géopolitiques."
  },
  "EXA1": {
-  "score": -2,
-  "justif": "Banques zone euro fragilisées par hausse ECB à 2,75%, spread toujours élevé, croissance Eurozone modérée 1,1% 2026; perspectives 2027 cautionneuses."
+  "score": -1,
+  "justif": "Banques zone euro incluses dans STOXX 600 +0,16% ; rendements obligataires à 5,2% soutiennent marges, mais volatilité géopolitique pèse."
  },
  "STEC": {
-  "score": -2,
-  "justif": "Technologie Europe sous-performe, secteur pénalisé par craintes AI et taux hauts, SAM/TSMC capex majeurs soutiennent mais hésitations fin année."
+  "score": -3,
+  "justif": "Technologie Europe recule : semi-conducteurs -1,5%, secteur tech -0,2% sur ventes de fin année, restrictions USA Export Controls Modernization Act du 21 décembre."
  },
  "DEFS": {
-  "score": 2,
-  "justif": "Incident finlandais (missile russe) ravive tensions géopolitiques, budgets défense EU +100% depuis Ukraine, 1,79 Mds€ décaissés défense; momentum structurel maintenu."
+  "score": 1,
+  "justif": "Défense Europe soutenue : tensions géopolitiques Iran, rapports possibles frappes US renforcent demande sectorielle malgré STOXX négatif."
  },
  "SMH": {
-  "score": 1,
-  "justif": "Semiconductors volatiles mais investissements TSMC/Samsung justifient optimisme structurel; pénalité court-terme taux mais soutien long terme capex génie élevé."
+  "score": -3,
+  "justif": "Semi-conducteurs mondiaux -1,5% jeudi ; 15/15 valeurs en baisse (Micron -2,6%, KLA -2,2%), restrictions export USA et réévaluation valorisations."
  },
  "GOAI": {
-  "score": 0,
-  "justif": "Robotique/IA marché 28,25 Mds$ 2026 mais hésitations fin année sur doutes sustainability AI; fondamentaux 2027 solides mais pas de catalyseur immédiat identifiable."
+  "score": -2,
+  "justif": "IA / Robotique monde décline : Anthropic -5,7%, secteur IA global -3,4% sur doutes durabilité trade IA et ventes de fin d'année massives."
  }
 }

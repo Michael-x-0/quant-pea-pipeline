@@ -56,14 +56,14 @@
     "pred_5d_pct": 0.059,
     "pred_eoy_pct": -0.02,
     "h_seances_eoy": 1,
-    "final_1d_pct": -0.11,
-    "final_5d_pct": -0.041,
-    "final_eoy_pct": -0.32
+    "final_1d_pct": -0.15,
+    "final_5d_pct": -0.141,
+    "final_eoy_pct": -0.62
    },
    "groupe": "core",
    "nom": "iShares MSCI World Swap PEA",
-   "news_score": -1,
-   "news_justif": "Marché mondial fragilisé, bilan 2026 en ligne avec prédictions quantitatives (-0,203 vs -0,619 réalisé), volatilité accrue en fin d'année."
+   "news_score": -2,
+   "news_justif": "Indice monde en baisse pour la 4e séance consécutive : S&P 500 -0,90%, Nasdaq -0,96%, tension géopolitique Iran et rendements obligataires à 5,2%."
   },
   "PE500": {
    "date": "2026-12-31",
@@ -107,7 +107,7 @@
    "groupe": "core",
    "nom": "Amundi PEA S&P 500 Screened",
    "news_score": -2,
-   "news_justif": "S&P 500 close -0,90% sur craintes taux 2027, Fed minutes hawkish, rendement 10Y à 5,19%, technologies pénalisées; bilan annuel +6,1% sous-performant."
+   "news_justif": "S&P 500 clôture 2026 à -0,90% ; inquiétudes hausse des taux 2027 suite minutes Fed, minutes janvier affichant stagnation de l'inflation."
   },
   "PCEU": {
    "date": "2026-12-31",
@@ -151,7 +151,7 @@
    "groupe": "core",
    "nom": "Amundi PEA MSCI Europe",
    "news_score": -1,
-   "news_justif": "Europe se contracte en fin 2026, tensions géopolitiques sans rupture majeure, ECB +25pb stabilise mais perspective 2027 incertaine."
+   "news_justif": "STOXX 600 +0,16% à 663,04 ; performance annuelle +11,2% malgré devise euro faible (-9,6%), secteurs auto et défense soutiennent."
   },
   "PAEEM": {
    "date": "2026-12-31",
@@ -188,14 +188,14 @@
     "pred_5d_pct": -0.418,
     "pred_eoy_pct": -0.09,
     "h_seances_eoy": 1,
-    "final_1d_pct": -0.161,
-    "final_5d_pct": -0.318,
-    "final_eoy_pct": 0.21
+    "final_1d_pct": -0.201,
+    "final_5d_pct": -0.418,
+    "final_eoy_pct": -0.09
    },
    "groupe": "core",
    "nom": "Amundi PEA MSCI Emerging Markets",
-   "news_score": 1,
-   "news_justif": "MSCI EM +4,91% YTD malgré décembre -2,6%, surperformance vs prédiction quantitative; Samsung/TSMC investissements Texas soutiennent optimisme secteur."
+   "news_score": 0,
+   "news_justif": "Marchés émergents mixtes : Kospi -1,16% (semi-conducteurs sous tension), Hong Kong +1,01%, MSCI EM Asia +52,7% annuel malgré fin décembre volatile."
   },
   "PTPXE": {
    "date": "2026-12-31",
@@ -232,14 +232,14 @@
     "pred_5d_pct": -0.111,
     "pred_eoy_pct": -0.05,
     "h_seances_eoy": 1,
-    "final_1d_pct": -0.181,
-    "final_5d_pct": -0.211,
-    "final_eoy_pct": -0.35
+    "final_1d_pct": -0.101,
+    "final_5d_pct": -0.011,
+    "final_eoy_pct": 0.25
    },
    "groupe": "core",
    "nom": "Amundi PEA Japon (TOPIX)",
-   "news_score": -1,
-   "news_justif": "TOPIX +1,73% sur semaine mais exposé yen faible face aux tensions Iran et remontée rendements US; fermeture année dans incertitude géopolitique."
+   "news_score": 1,
+   "news_justif": "Nikkei +21,3% annuel clôture 2026 à 61060 ; TOPIX +0,63% jeudi, marché japonais rebondit après choc final année, yen bénéficie."
   },
   "RS2K": {
    "date": "2026-12-31",
@@ -283,7 +283,7 @@
    "groupe": "core",
    "nom": "Amundi Russell 2000",
    "news_score": -2,
-   "news_justif": "Russell 2000 pénalisé par hausse taux Fed et craintes récession 2027, orientation petit cap volatile; bilan 2026 +6,6% masque volatilité T4."
+   "news_justif": "Russell 2000 -0,90% jeudi ; petit cap américaine soufre tensions géopolitiques Iran-États-Unis et anticipation hausse taux 2027."
   },
   "PUST": {
    "date": "2026-12-31",
@@ -320,14 +320,14 @@
     "pred_5d_pct": 0.284,
     "pred_eoy_pct": 0.01,
     "h_seances_eoy": 1,
-    "final_1d_pct": -0.15,
-    "final_5d_pct": -0.016,
-    "final_eoy_pct": -0.89
+    "final_1d_pct": -0.11,
+    "final_5d_pct": 0.084,
+    "final_eoy_pct": -0.59
    },
    "groupe": "core",
    "nom": "Amundi PEA Nasdaq-100",
-   "news_score": -3,
-   "news_justif": "Nasdaq -0,96% fin année, secteur techno baissier sur doutes IA, Fed signale +2 hausses probables 2027 portant taux à 4,50-4,75%; bilan annuel +5,3% décevant."
+   "news_score": -2,
+   "news_justif": "Nasdaq-100 -0,96% jeudi ; secteur tech décline globalement (-1,5% semi-conducteurs, IA -3,4%) sur crises taux et géopolitiques."
   },
   "EXA1": {
    "date": "2026-12-31",
@@ -364,14 +364,14 @@
     "pred_5d_pct": -0.314,
     "pred_eoy_pct": -0.08,
     "h_seances_eoy": 1,
-    "final_1d_pct": -0.261,
-    "final_5d_pct": -0.514,
-    "final_eoy_pct": -0.68
+    "final_1d_pct": -0.221,
+    "final_5d_pct": -0.414,
+    "final_eoy_pct": -0.38
    },
    "groupe": "sectoriel",
    "nom": "iShares EURO STOXX Banks 30-15 (Acc)",
-   "news_score": -2,
-   "news_justif": "Banques zone euro fragilisées par hausse ECB à 2,75%, spread toujours élevé, croissance Eurozone modérée 1,1% 2026; perspectives 2027 cautionneuses."
+   "news_score": -1,
+   "news_justif": "Banques zone euro incluses dans STOXX 600 +0,16% ; rendements obligataires à 5,2% soutiennent marges, mais volatilité géopolitique pèse."
   },
   "STEC": {
    "date": "2026-12-31",
@@ -408,14 +408,14 @@
     "pred_5d_pct": -0.162,
     "pred_eoy_pct": -0.05,
     "h_seances_eoy": 1,
-    "final_1d_pct": -0.211,
-    "final_5d_pct": -0.362,
-    "final_eoy_pct": -0.65
+    "final_1d_pct": -0.251,
+    "final_5d_pct": -0.462,
+    "final_eoy_pct": -0.95
    },
    "groupe": "sectoriel",
    "nom": "iShares STOXX Europe 600 Technology (Acc)",
-   "news_score": -2,
-   "news_justif": "Technologie Europe sous-performe, secteur pénalisé par craintes AI et taux hauts, SAM/TSMC capex majeurs soutiennent mais hésitations fin année."
+   "news_score": -3,
+   "news_justif": "Technologie Europe recule : semi-conducteurs -1,5%, secteur tech -0,2% sur ventes de fin année, restrictions USA Export Controls Modernization Act du 21 décembre."
   },
   "DEFS": {
    "date": "2026-12-31",
@@ -452,14 +452,14 @@
     "pred_5d_pct": 0.679,
     "pred_eoy_pct": 0.03,
     "h_seances_eoy": 1,
-    "final_1d_pct": 0.068,
-    "final_5d_pct": 0.879,
-    "final_eoy_pct": 0.63
+    "final_1d_pct": 0.028,
+    "final_5d_pct": 0.779,
+    "final_eoy_pct": 0.33
    },
    "groupe": "sectoriel",
    "nom": "Amundi Stoxx Europe Defense",
-   "news_score": 2,
-   "news_justif": "Incident finlandais (missile russe) ravive tensions géopolitiques, budgets défense EU +100% depuis Ukraine, 1,79 Mds€ décaissés défense; momentum structurel maintenu."
+   "news_score": 1,
+   "news_justif": "Défense Europe soutenue : tensions géopolitiques Iran, rapports possibles frappes US renforcent demande sectorielle malgré STOXX négatif."
   },
   "SMH": {
    "date": "2026-12-31",
@@ -474,36 +474,36 @@
    "ytd": 0.47258347647180976,
    "ma5": 79.26360000000001,
    "ma10": 79.8796,
-   "ma20": 78.09845,
-   "ma50": 77.88152000000001,
-   "ma100": 86.29251999999997,
-   "ma200": 89.19864999999999,
-   "trend_20d": 0.004379449020957627,
-   "z20": -0.02711295973705834,
-   "rsi14": 48.31449062413778,
-   "vol20_d": 0.02556698442255735,
-   "vol20_ann": 0.4058632953356945,
+   "ma20": 78.07075,
+   "ma50": 77.87044,
+   "ma100": 86.28697999999997,
+   "ma200": 89.19587999999996,
+   "trend_20d": 0.00446848273638083,
+   "z20": -0.017768818131887274,
+   "rsi14": 48.36675303074307,
+   "vol20_d": 0.026011581103307077,
+   "vol20_ann": 0.4129210488416258,
    "dist_52wk_high": -0.28590780946801886,
-   "vol_ratio": 0.9364069346542199,
+   "vol_ratio": 0.9367638650657518,
    "px_vs_ma5": -0.015739885647384266,
    "px_vs_ma10": -0.02333011181828637,
-   "px_vs_ma20": -0.001055718775468617,
-   "px_vs_ma50": 0.0017267254157340428,
-   "px_vs_ma100": -0.09591236876614528,
-   "px_vs_ma200": -0.1253679287747066,
+   "px_vs_ma20": -0.0007012869736745531,
+   "px_vs_ma50": 0.00186925873283883,
+   "px_vs_ma100": -0.09585432240182667,
+   "px_vs_ma200": -0.12534076686053164,
    "pred": {
-    "pred_1d_pct": 0.063,
-    "pred_5d_pct": 0.263,
+    "pred_1d_pct": 0.059,
+    "pred_5d_pct": 0.255,
     "pred_eoy_pct": 0.05,
     "h_seances_eoy": 1,
-    "final_1d_pct": 0.103,
-    "final_5d_pct": 0.363,
-    "final_eoy_pct": 0.35
+    "final_1d_pct": -0.061,
+    "final_5d_pct": -0.045,
+    "final_eoy_pct": -0.85
    },
    "groupe": "sectoriel",
    "nom": "VanEck Semiconductor",
-   "news_score": 1,
-   "news_justif": "Semiconductors volatiles mais investissements TSMC/Samsung justifient optimisme structurel; pénalité court-terme taux mais soutien long terme capex génie élevé."
+   "news_score": -3,
+   "news_justif": "Semi-conducteurs mondiaux -1,5% jeudi ; 15/15 valeurs en baisse (Micron -2,6%, KLA -2,2%), restrictions export USA et réévaluation valorisations."
   },
   "GOAI": {
    "date": "2026-12-31",
@@ -540,14 +540,14 @@
     "pred_5d_pct": 0.455,
     "pred_eoy_pct": -0.01,
     "h_seances_eoy": 1,
-    "final_1d_pct": -0.081,
-    "final_5d_pct": 0.455,
-    "final_eoy_pct": -0.01
+    "final_1d_pct": -0.161,
+    "final_5d_pct": 0.255,
+    "final_eoy_pct": -0.61
    },
    "groupe": "sectoriel",
    "nom": "Amundi MSCI Robotics & AI",
-   "news_score": 0,
-   "news_justif": "Robotique/IA marché 28,25 Mds$ 2026 mais hésitations fin année sur doutes sustainability AI; fondamentaux 2027 solides mais pas de catalyseur immédiat identifiable."
+   "news_score": -2,
+   "news_justif": "IA / Robotique monde décline : Anthropic -5,7%, secteur IA global -3,4% sur doutes durabilité trade IA et ventes de fin d'année massives."
   }
  }
 }
